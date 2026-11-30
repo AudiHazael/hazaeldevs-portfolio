@@ -103,7 +103,7 @@ function buildEmail({ name, email, subject, message }) {
                 <td style="padding:20px 32px;border-top:1px solid #27272a;">
                   <p style="margin:0;color:#52525b;font-size:12px;">
                     Sent from the contact form at
-                    <a href="https://www.hazaeldevs.com" style="color:#7c3aed;text-decoration:none;">hazaeldevs.com</a>
+                    <a href="https://digitalthrive.com.ng" style="color:#7c3aed;text-decoration:none;">digitalthrive.com.ng</a>
                   </p>
                 </td>
               </tr>
@@ -142,7 +142,7 @@ export async function POST(req) {
 
     await resend.emails.send({
       // ✦ Once your domain is verified in Resend, change this to:
-      //   from: "HazaelDevs <hello@hazaeldevs.com>"
+      //   from: "HazaelDevs <hello@digitalthrive.com.ng>"
       // Until then, the sandbox address works for testing only.
       from: "HazaelDevs Portfolio <hazael@hazaeldevs.com>",
       to: ["hazaeldevs@gmail.com"],

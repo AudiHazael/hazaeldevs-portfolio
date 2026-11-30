@@ -18,7 +18,7 @@ const outfit = Outfit({
 // Every page inherits this and can override specific fields via its own
 // `export const metadata` — no react-helmet-async needed.
 export const metadata = {
-  metadataBase: new URL("https://www.hazaeldevs.com"),
+  metadataBase: new URL("https://digitalthrive.com.ng"),
 
   title: {
     default: "Web Designer & Developer for Small Businesses | HazaelDevs",
@@ -40,13 +40,13 @@ export const metadata = {
     "HazaellDevs",
     "Audi Hazael",
   ],
-  authors: [{ name: "Audi Hazael", url: "https://www.hazaeldevs.com" }],
+  authors: [{ name: "Audi Hazael", url: "https://digitalthrive.com.ng" }],
   creator: "Audi Hazael",
 
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://www.hazaeldevs.com",
+    url: "https://digitalthrive.com.ng",
     siteName: "HazaelDevs",
     title: "Web Design & Business Systems Developer | HazaelDevs",
     description:
@@ -87,7 +87,7 @@ export const metadata = {
   },
 
   alternates: {
-    canonical: "https://www.hazaeldevs.com",
+    canonical: "https://digitalthrive.com.ng",
   },
 };
 

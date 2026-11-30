@@ -10,14 +10,14 @@ const personSchema = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: "Audi Hazael",
-  url: "https://www.hazaeldevs.com",
+  url: "https://digitalthrive.com.ng",
   jobTitle: "Website & Systems Developer",
   description:
     "Website and systems developer with 3 years of client work. Started with Figma and design, now builds full-stack platforms and business tools for small businesses and startups.",
   worksFor: {
     "@type": "Organization",
     name: "HazaelDevs",
-    url: "https://www.hazaeldevs.com",
+    url: "https://digitalthrive.com.ng",
   },
   address: {
     "@type": "PostalAddress",
@@ -44,13 +44,13 @@ const breadcrumbSchema = {
       "@type": "ListItem",
       position: 1,
       name: "Home",
-      item: "https://www.hazaeldevs.com",
+      item: "https://digitalthrive.com.ng",
     },
     {
       "@type": "ListItem",
       position: 2,
       name: "About",
-      item: "https://www.hazaeldevs.com/about",
+      item: "https://digitalthrive.com.ng/about",
     },
   ],
 };
@@ -68,13 +68,13 @@ export const metadata = {
     "Next.js developer background",
     "freelance developer Nigeria story",
   ],
-  alternates: { canonical: "https://www.hazaeldevs.com/about" },
+  alternates: { canonical: "https://digitalthrive.com.ng/about" },
   openGraph: {
     type: "website",
     title: "About Audi Hazael | HazaelDevs",
     description:
       "Lagos-based web designer and systems developer helping businesses get more leads and improve operations.",
-    url: "https://www.hazaeldevs.com/about",
+    url: "https://digitalthrive.com.ng/about",
     images: [
       {
         url: "/og-preview.png",

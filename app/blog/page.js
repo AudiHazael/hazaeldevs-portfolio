@@ -20,12 +20,12 @@ export const metadata = {
     "small business SEO content",
     "website strategy for startups",
   ],
-  alternates: { canonical: "https://www.hazaeldevs.com/blog" },
+  alternates: { canonical: "https://digitalthrive.com.ng/blog" },
   openGraph: {
     title: "Blog | HazaelDevs",
     description:
       "Actionable guides on websites, SEO, lead generation, and business systems for small businesses.",
-    url: "https://www.hazaeldevs.com/blog",
+    url: "https://digitalthrive.com.ng/blog",
   },
   twitter: {
     card: "summary_large_image",
@@ -39,13 +39,13 @@ const blogSchema = {
   "@context": "https://schema.org",
   "@type": "Blog",
   name: "HazaelDevs Blog",
-  url: "https://www.hazaeldevs.com/blog",
+  url: "https://digitalthrive.com.ng/blog",
   description:
     "Actionable guides on small business websites, lead generation, and workflow systems.",
   publisher: {
     "@type": "Organization",
     name: "HazaelDevs",
-    url: "https://www.hazaeldevs.com",
+    url: "https://digitalthrive.com.ng",
   },
 };
 
@@ -57,13 +57,13 @@ const breadcrumbSchema = {
       "@type": "ListItem",
       position: 1,
       name: "Home",
-      item: "https://www.hazaeldevs.com",
+      item: "https://digitalthrive.com.ng",
     },
     {
       "@type": "ListItem",
       position: 2,
       name: "Blog",
-      item: "https://www.hazaeldevs.com/blog",
+      item: "https://digitalthrive.com.ng/blog",
     },
   ],
 };

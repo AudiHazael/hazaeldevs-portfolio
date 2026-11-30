@@ -11,11 +11,11 @@ const portfolioSchema = {
   name: "HazaelDevs Portfolio",
   description:
     "Websites, landing pages, and business systems built for small businesses and startups by Audi Hazael.",
-  url: "https://www.hazaeldevs.com/portfolio",
+  url: "https://digitalthrive.com.ng/portfolio",
   author: {
     "@type": "Person",
     name: "Audi Hazael",
-    url: "https://www.hazaeldevs.com",
+    url: "https://digitalthrive.com.ng",
     jobTitle: "Website & Systems Developer",
     worksFor: { "@type": "Organization", name: "HazaelDevs" },
   },
@@ -64,13 +64,13 @@ const breadcrumbSchema = {
       "@type": "ListItem",
       position: 1,
       name: "Home",
-      item: "https://www.hazaeldevs.com",
+      item: "https://digitalthrive.com.ng",
     },
     {
       "@type": "ListItem",
       position: 2,
       name: "Portfolio",
-      item: "https://www.hazaeldevs.com/portfolio",
+      item: "https://digitalthrive.com.ng/portfolio",
     },
   ],
 };
@@ -88,14 +88,14 @@ export const metadata = {
     "HaulConnect logistics platform",
     "business systems developer portfolio",
   ],
-  alternates: { canonical: "https://www.hazaeldevs.com/portfolio" },
+  alternates: { canonical: "https://digitalthrive.com.ng/portfolio" },
   openGraph: {
     type: "website",
     title:
       "Portfolio — Websites & Systems Built for Real Businesses | HazaelDevs",
     description:
       "Real client websites, landing pages, and business systems built for small businesses and startups.",
-    url: "https://www.hazaeldevs.com/portfolio",
+    url: "https://digitalthrive.com.ng/portfolio",
     images: [
       {
         url: "/og-preview.png",

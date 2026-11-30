@@ -14,7 +14,7 @@ const softwareServiceSchema = {
   provider: {
     "@type": "ProfessionalService",
     name: "HazaelDevs",
-    url: "https://www.hazaeldevs.com",
+    url: "https://digitalthrive.com.ng",
     founder: { "@type": "Person", name: "Audi Hazael" },
     areaServed: ["Nigeria", "Global"],
     address: {
@@ -61,7 +61,7 @@ const haulConnectAppSchema = {
   author: {
     "@type": "Person",
     name: "Audi Hazael",
-    url: "https://www.hazaeldevs.com",
+    url: "https://digitalthrive.com.ng",
   },
   featureList: [
     "Dual Kanban pipeline for leads and jobs",
@@ -88,13 +88,13 @@ const breadcrumbSchema = {
       "@type": "ListItem",
       position: 1,
       name: "Home",
-      item: "https://www.hazaeldevs.com",
+      item: "https://digitalthrive.com.ng",
     },
     {
       "@type": "ListItem",
       position: 2,
       name: "Systems",
-      item: "https://www.hazaeldevs.com/systems",
+      item: "https://digitalthrive.com.ng/systems",
     },
   ],
 };
@@ -149,13 +149,13 @@ export const metadata = {
     "business process automation Nigeria",
     "replace Airtable with custom dashboard",
   ],
-  alternates: { canonical: "https://www.hazaeldevs.com/systems" },
+  alternates: { canonical: "https://digitalthrive.com.ng/systems" },
   openGraph: {
     type: "website",
     title: "Business Systems & Workflow Development | HazaelDevs",
     description:
       "Custom internal tools, operations dashboards, and workflow automation that replace manual processes.",
-    url: "https://www.hazaeldevs.com/systems",
+    url: "https://digitalthrive.com.ng/systems",
     images: [
       {
         url: "/og-systems.png",

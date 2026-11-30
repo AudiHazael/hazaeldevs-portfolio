@@ -10,7 +10,7 @@ import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
 
-const BASE_URL = "https://hazaeldevs.com/";
+const BASE_URL = "https://digitalthrive.com.ng/";
 
 const portfolioItems = [
   {

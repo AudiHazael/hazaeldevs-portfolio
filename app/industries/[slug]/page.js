@@ -18,7 +18,7 @@ export async function generateMetadata({ params }) {
   const industry = getIndustryBySlug(slug);
   if (!industry) return {};
 
-  const url = `https://www.hazaeldevs.com/industries/${industry.slug}`;
+  const url = `https://digitalthrive.com.ng/industries/${industry.slug}`;
 
   return {
     title: industry.metaTitle,
@@ -52,7 +52,7 @@ export default async function IndustryPage({ params }) {
     provider: {
       "@type": "ProfessionalService",
       name: "HazaelDevs",
-      url: "https://www.hazaeldevs.com",
+      url: "https://digitalthrive.com.ng",
     },
     areaServed: "Global",
     audience: {

@@ -8,12 +8,12 @@ const personSchema = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: "Audi Hazael",
-  url: "https://www.hazaeldevs.com",
+  url: "https://digitalthrive.com.ng",
   jobTitle: "Website & Systems Developer",
   worksFor: {
     "@type": "Organization",
     name: "HazaelDevs",
-    url: "https://www.hazaeldevs.com",
+    url: "https://digitalthrive.com.ng",
   },
   address: {
     "@type": "PostalAddress",
@@ -35,7 +35,7 @@ const contactPageSchema = {
   name: "Work With HazaelDevs",
   description:
     "Contact Audi Hazael for website design, development, and business systems work.",
-  url: "https://www.hazaeldevs.com/contact",
+  url: "https://digitalthrive.com.ng/contact",
   mainEntity: { "@type": "Person", name: "Audi Hazael" },
 };
 
@@ -47,13 +47,13 @@ const breadcrumbSchema = {
       "@type": "ListItem",
       position: 1,
       name: "Home",
-      item: "https://www.hazaeldevs.com",
+      item: "https://digitalthrive.com.ng",
     },
     {
       "@type": "ListItem",
       position: 2,
       name: "Contact",
-      item: "https://www.hazaeldevs.com/contact",
+      item: "https://digitalthrive.com.ng/contact",
     },
   ],
 };
@@ -104,13 +104,13 @@ export const metadata = {
     "business systems consultant Nigeria",
     "web developer contact Lagos",
   ],
-  alternates: { canonical: "https://www.hazaeldevs.com/contact" },
+  alternates: { canonical: "https://digitalthrive.com.ng/contact" },
   openGraph: {
     type: "website",
     title: "Work With Me | HazaelDevs",
     description:
       "Need a website or business workflow system? Send your project brief and get a response within 24 hours.",
-    url: "https://www.hazaeldevs.com/contact",
+    url: "https://digitalthrive.com.ng/contact",
     images: [
       {
         url: "/og-contact.png",

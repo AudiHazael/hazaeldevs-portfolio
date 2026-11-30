@@ -18,8 +18,8 @@ export default function Reviews() {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     name: "Haza’ElDevs Web Development",
-    image: "https://www.hazaeldevs.com/og-preview.png",
-    url: "https://www.hazaeldevs.com/",
+    image: "https://digitalthrive.com.ng/og-preview.png",
+    url: "https://digitalthrive.com.ng/",
 
     address: {
       "@type": "PostalAddress",

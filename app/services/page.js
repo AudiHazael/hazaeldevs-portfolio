@@ -23,7 +23,7 @@ const serviceSchema = {
   provider: {
     "@type": "ProfessionalService",
     name: "HazaelDevs",
-    url: "https://www.hazaeldevs.com",
+    url: "https://digitalthrive.com.ng",
     founder: { "@type": "Person", name: "Audi Hazael" },
     areaServed: [
       "Nigeria",
@@ -89,13 +89,13 @@ const breadcrumbSchema = {
       "@type": "ListItem",
       position: 1,
       name: "Home",
-      item: "https://www.hazaeldevs.com",
+      item: "https://digitalthrive.com.ng",
     },
     {
       "@type": "ListItem",
       position: 2,
       name: "Services",
-      item: "https://www.hazaeldevs.com/services",
+      item: "https://digitalthrive.com.ng/services",
     },
   ],
 };
@@ -148,13 +148,13 @@ export const metadata = {
     "business systems developer",
     "workflow automation developer Nigeria",
   ],
-  alternates: { canonical: "https://www.hazaeldevs.com/services" },
+  alternates: { canonical: "https://digitalthrive.com.ng/services" },
   openGraph: {
     type: "website",
     title: "Web Design & Development Services | HazaelDevs",
     description:
       "Conversion-focused websites, landing pages, and business systems for small businesses and startups.",
-    url: "https://www.hazaeldevs.com/services",
+    url: "https://digitalthrive.com.ng/services",
     images: [
       {
         url: "/og-services.png",

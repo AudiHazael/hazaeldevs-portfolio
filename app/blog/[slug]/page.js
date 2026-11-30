@@ -26,11 +26,11 @@ export async function generateMetadata({ params }) {
     title: post.title,
     description: post.description,
     keywords: post.tags,
-    alternates: { canonical: `https://www.hazaeldevs.com/blog/${post.slug}` },
+    alternates: { canonical: `https://digitalthrive.com.ng/blog/${post.slug}` },
     openGraph: {
       title: post.title,
       description: post.description,
-      url: `https://www.hazaeldevs.com/blog/${post.slug}`,
+      url: `https://digitalthrive.com.ng/blog/${post.slug}`,
       type: "article",
       publishedTime: post.date,
       modifiedTime: post.date,
@@ -126,14 +126,14 @@ export default async function BlogPost({ params }) {
     author: {
       "@type": "Person",
       name: "Audi Hazael",
-      url: "https://www.hazaeldevs.com",
+      url: "https://digitalthrive.com.ng",
     },
     publisher: {
       "@type": "Organization",
       name: "HazaelDevs",
-      url: "https://www.hazaeldevs.com",
+      url: "https://digitalthrive.com.ng",
     },
-    url: `https://www.hazaeldevs.com/blog/${post.slug}`,
+    url: `https://digitalthrive.com.ng/blog/${post.slug}`,
     keywords: post.tags?.join(", "),
   };
 
@@ -145,19 +145,19 @@ export default async function BlogPost({ params }) {
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://www.hazaeldevs.com",
+        item: "https://digitalthrive.com.ng",
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "Blog",
-        item: "https://www.hazaeldevs.com/blog",
+        item: "https://digitalthrive.com.ng/blog",
       },
       {
         "@type": "ListItem",
         position: 3,
         name: post.title,
-        item: `https://www.hazaeldevs.com/blog/${post.slug}`,
+        item: `https://digitalthrive.com.ng/blog/${post.slug}`,
       },
     ],
   };

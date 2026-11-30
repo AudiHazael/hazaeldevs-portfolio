@@ -28,13 +28,13 @@ export const metadata = {
     "workflow automation for small business",
   ],
   alternates: {
-    canonical: "https://www.hazaeldevs.com",
+    canonical: "https://digitalthrive.com.ng",
   },
   openGraph: {
     title: "Web Designer & Business Systems Developer | HazaelDevs",
     description:
       "High-conversion websites, landing pages, and workflow systems for startups and small businesses.",
-    url: "https://www.hazaeldevs.com",
+    url: "https://digitalthrive.com.ng",
     images: [
       {
         url: "/og-preview.png",
@@ -60,13 +60,13 @@ const websiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
   name: "HazaelDevs",
-  url: "https://www.hazaeldevs.com",
+  url: "https://digitalthrive.com.ng",
   description:
     "Websites, landing pages, sales funnels, and business systems for small businesses and startups. Built by Audi Hazael in Lagos, Nigeria.",
   author: { "@type": "Person", name: "Audi Hazael" },
   potentialAction: {
     "@type": "SearchAction",
-    target: "https://www.hazaeldevs.com/?s={search_term_string}",
+    target: "https://digitalthrive.com.ng/?s={search_term_string}",
     "query-input": "required name=search_term_string",
   },
 };
@@ -75,9 +75,9 @@ const professionalServiceSchema = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   name: "HazaelDevs",
-  url: "https://www.hazaeldevs.com",
-  logo: "https://www.hazaeldevs.com/Logo-Image.png",
-  image: "https://www.hazaeldevs.com/og-preview.png",
+  url: "https://digitalthrive.com.ng",
+  logo: "https://digitalthrive.com.ng/Logo-Image.png",
+  image: "https://digitalthrive.com.ng/og-preview.png",
   description:
     "Website design, development, and business systems for small businesses and startups. Based in Lagos, Nigeria — serving clients globally.",
   founder: {

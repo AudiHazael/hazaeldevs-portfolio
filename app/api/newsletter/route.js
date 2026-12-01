@@ -42,11 +42,9 @@ export async function POST(req) {
 
     // Send confirmation email to subscriber
     await resend.emails.send({
-      from: "HazaelDevs <onboarding@resend.dev>",
-      // ✦ Change to your verified domain when ready:
-      // from: "HazaelDevs <hello@digitalthrive.com.ng>",
+      from: process.env.RESEND_FROM || "DigitalThrive <hello@digitalthrive.com.ng>",
       to: [email],
-      subject: "You're subscribed to HazaelDevs",
+      subject: "You're subscribed to DigitalThrive",
       html: `
         <!DOCTYPE html>
         <html lang="en">

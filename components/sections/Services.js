@@ -332,7 +332,7 @@ function Services({ showHeading = false }) {
             <div className="absolute -inset-3 rounded-3xl border border-purple-400/10" />
 
             <div className="relative w-full overflow-hidden rounded-2xl border border-white/10 bg-zinc-900">
-              <div className="relative w-full aspect-4/5 max-h-[560px] ">
+              <div className="relative w-full aspect-4/5 max-h-140 ">
                 <Image
                   src="/hazael-audi (2).jpg"
                   alt="Hazael Audi, website and systems developer"

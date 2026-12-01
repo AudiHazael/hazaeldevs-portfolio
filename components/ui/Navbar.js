@@ -82,10 +82,10 @@ export default function Navbar() {
       variants={fadeDown}
     >
       <div className="flex justify-between items-center mx-auto px-4 py-3 max-w-[90%]">
-        <Link href="/" aria-label="HazaelDevs home">
+        <Link href="/" aria-label="DigitalThrive home">
           <Image
             src="/logo.png"
-            alt="HazaelDevs logo"
+            alt="DigitalThrive logo"
             width={100}
             height={40}
             priority

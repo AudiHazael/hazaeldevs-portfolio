@@ -12,7 +12,7 @@ const personSchema = {
   jobTitle: "Website & Systems Developer",
   worksFor: {
     "@type": "Organization",
-    name: "HazaelDevs",
+    name: "DigitalThrive",
     url: "https://digitalthrive.com.ng",
   },
   address: {
@@ -32,7 +32,7 @@ const personSchema = {
 const contactPageSchema = {
   "@context": "https://schema.org",
   "@type": "ContactPage",
-  name: "Work With HazaelDevs",
+  name: "Work With DigitalThrive",
   description:
     "Contact Audi Hazael for website design, development, and business systems work.",
   url: "https://digitalthrive.com.ng/contact",
@@ -107,25 +107,25 @@ export const metadata = {
   alternates: { canonical: "https://digitalthrive.com.ng/contact" },
   openGraph: {
     type: "website",
-    title: "Work With Me | HazaelDevs",
+    title: "Work With DigitalThrive",
     description:
       "Need a website or business workflow system? Send your project brief and get a response within 24 hours.",
     url: "https://digitalthrive.com.ng/contact",
     images: [
       {
-        url: "/og-contact.png",
+        url: "/og-preview.png",
         width: 1200,
         height: 630,
-        alt: "Contact HazaelDevs",
+        alt: "Contact DigitalThrive",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Work With Me | HazaelDevs",
+    title: "Work With DigitalThrive",
     description:
       "Need a website or business workflow system? Send your project brief and get a response within 24 hours.",
-    images: ["/og-contact.png"],
+    images: ["/og-preview.png"],
   },
   other: {
     "schema-person": JSON.stringify(personSchema),

@@ -22,21 +22,13 @@ const serviceSchema = {
   serviceType: "Web Design and Development",
   provider: {
     "@type": "ProfessionalService",
-    name: "HazaelDevs",
+    name: "DigitalThrive",
     url: "https://digitalthrive.com.ng",
     founder: { "@type": "Person", name: "Audi Hazael" },
     areaServed: [
-      "Nigeria",
-      "United Kingdom",
-      "United States",
-      "Canada",
-      "Global",
+      { "@type": "Country", name: "Nigeria" },
+      { "@type": "Place", name: "Lagos, Nigeria" },
     ],
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Lagos",
-      addressCountry: "NG",
-    },
   },
   hasOfferCatalog: {
     "@type": "OfferCatalog",
@@ -132,44 +124,40 @@ const faqSchema = {
 };
 
 export const metadata = {
-  title: "Web Design & Development Services for Small Businesses",
+  title: "Website Design & Development Services in Nigeria",
   description:
-    "Get a conversion-focused website, landing page, or business system built for your small business. Clear scope, transparent pricing, and delivery you can trust.",
+    "DigitalThrive provides professional website design, custom web development, landing pages and sales funnels for businesses across Nigeria.",
   keywords: [
-    "small business web design services",
-    "website developer for small business",
-    "web design services for small businesses",
-    "affordable website packages Nigeria",
-    "website design Lagos",
-    "landing page developer Lagos",
-    "lead generation landing page developer",
-    "business website designer",
-    "Next.js developer Nigeria",
-    "business systems developer",
-    "workflow automation developer Nigeria",
+    "website design company in Nigeria",
+    "website development company in Nigeria",
+    "professional website design in Nigeria",
+    "website designers in Lagos",
+    "business website design",
+    "landing page design services",
+    "sales funnel development",
   ],
   alternates: { canonical: "https://digitalthrive.com.ng/services" },
   openGraph: {
     type: "website",
-    title: "Web Design & Development Services | HazaelDevs",
+    title: "Website Design & Development Services | DigitalThrive",
     description:
       "Conversion-focused websites, landing pages, and business systems for small businesses and startups.",
     url: "https://digitalthrive.com.ng/services",
     images: [
       {
-        url: "/og-services.png",
+        url: "/og-preview.png",
         width: 1200,
         height: 630,
-        alt: "HazaelDevs Services",
+        alt: "DigitalThrive website and development services",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Web Design & Development Services | HazaelDevs",
+    title: "Website Design & Development Services | DigitalThrive",
     description:
       "Conversion-focused websites, landing pages, and business systems for small businesses and startups.",
-    images: ["/og-services.png"],
+    images: ["/og-preview.png"],
   },
   other: {
     "schema-service": JSON.stringify(serviceSchema),

@@ -43,10 +43,10 @@ function Footer() {
           variants={fadeInUp}
           custom={0.4}
         >
-          <Link href="/" aria-label="HazaelDevs home">
+          <Link href="/" aria-label="DigitalThrive home">
             <Image
               src="/Logo-Image.png"
-              alt="HazaelDevs logo"
+              alt="DigitalThrive logo"
               width={128}
               height={128}
               className="h-10 w-auto object-contain"
@@ -127,7 +127,7 @@ function Footer() {
           custom={0.6}
         >
           <p>
-            © {new Date().getFullYear()} Haza’ElDevs · Built by{" "}
+            © {new Date().getFullYear()} DigitalThrive · Built by{" "}
             <a
               href="https://digitalthrive.com.ng/"
               target="_blank"

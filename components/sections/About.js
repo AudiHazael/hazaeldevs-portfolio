@@ -148,7 +148,7 @@ const CombinedHeroAbout = () => {
             className="pt-4 border-gray-700 md:border-t"
           >
             <h5 className="font-semibold text-white text-lg">
-              HazaelDevs · Audi Hazael
+              DigitalThrive · Audi Hazael
             </h5>
           </motion.div>
         </motion.div>

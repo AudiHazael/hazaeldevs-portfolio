@@ -141,10 +141,8 @@ export async function POST(req) {
     }
 
     await resend.emails.send({
-      // ✦ Once your domain is verified in Resend, change this to:
-      //   from: "HazaelDevs <hello@digitalthrive.com.ng>"
-      // Until then, the sandbox address works for testing only.
-      from: "HazaelDevs Portfolio <hazael@hazaeldevs.com>",
+      // Use the verified DigitalThrive sender configured in the environment.
+      from: process.env.RESEND_FROM || "DigitalThrive <hello@digitalthrive.com.ng>",
       to: ["hazaeldevs@gmail.com"],
       subject: `[Portfolio] ${subject || "New enquiry"} — ${name}`,
       // reply_to lets you hit Reply in Gmail and go straight to the sender

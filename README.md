@@ -1,4 +1,4 @@
-# HazaelDevs Portfolio — Next.js
+# DigitalThrive Portfolio — Next.js
 
 Migrated from React + Vite to Next.js 15 (App Router).
 

@@ -58,7 +58,7 @@ const portfolioItems = [
     repoLink: "https://github.com/AudiHazael/Luxor",
   },
   {
-    title: "HazaelDevs Store",
+    title: "DigitalThrive Gadget Store",
     text: "A sleek and user-friendly interface for a modern gadget store. This is a fully responsive frontend interface featuring product listings, filterable categories, a dynamic cart, and reusable components for scalability.",
     img: "/ecom.png",
     tools: [],
@@ -99,16 +99,16 @@ const Portfolio = () => {
   const portfolioSchema = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: "Haza’ElDevs Web Development Portfolio",
+    name: "DigitalThrive Web Development Portfolio",
     description:
-      "A collection of successful front-end development projects and designs built by Haza’ElDevs.",
+      "A collection of website and application projects delivered for businesses.",
     mainEntity: portfolioItems.map((item) => ({
       "@type": "CreativeWork",
       name: item.title,
       description: item.text,
       url: item.previewLink,
       image: `${BASE_URL}${item.img}`,
-      author: { "@type": "Person", name: "Haza’ElDevs" },
+      author: { "@type": "Organization", name: "DigitalThrive" },
       keywords: item.tools.join(", "),
     })),
   };

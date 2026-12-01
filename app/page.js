@@ -15,40 +15,40 @@ import Contact from "@/components/sections/Contact";
 
 // ─── METADATA ────────────────────────────────────────────────────────────────
 export const metadata = {
-  title: "Web Designer & Business Systems Developer for Small Businesses",
+  title: "DigitalThrive | Website Design & Development in Nigeria",
   description:
-    "Need a website that brings in leads? HazaelDevs builds high-conversion business websites, landing pages, and workflow systems for startups and small businesses.",
+    "DigitalThrive builds professional websites, custom web applications and business management systems to help businesses work smarter and grow.",
   keywords: [
-    "small business web designer",
-    "website developer for small business",
-    "lead generation website developer",
-    "landing page developer Nigeria",
-    "sales funnel developer Lagos",
-    "business systems developer Lagos",
-    "workflow automation for small business",
+    "website design company in Nigeria",
+    "website development company in Nigeria",
+    "business website design",
+    "website designers in Lagos",
+    "custom web application development",
+    "business management systems",
+    "business process automation services",
   ],
   alternates: {
     canonical: "https://digitalthrive.com.ng",
   },
   openGraph: {
-    title: "Web Designer & Business Systems Developer | HazaelDevs",
+    title: "DigitalThrive | Website Design & Development in Nigeria",
     description:
-      "High-conversion websites, landing pages, and workflow systems for startups and small businesses.",
+      "Professional websites, custom web applications and business management systems for businesses across Nigeria.",
     url: "https://digitalthrive.com.ng",
     images: [
       {
         url: "/og-preview.png",
         width: 1200,
         height: 630,
-        alt: "HazaelDevs Home",
+        alt: "DigitalThrive website and business systems",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Web Designer & Business Systems Developer | HazaelDevs",
+    title: "DigitalThrive | Website Design & Development in Nigeria",
     description:
-      "High-conversion websites, landing pages, and workflow systems for startups and small businesses.",
+      "Professional websites, custom web applications and business management systems for businesses across Nigeria.",
     images: ["/og-preview.png"],
   },
 };
@@ -59,10 +59,10 @@ export const metadata = {
 const websiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  name: "HazaelDevs",
+  name: "DigitalThrive",
   url: "https://digitalthrive.com.ng",
   description:
-    "Websites, landing pages, sales funnels, and business systems for small businesses and startups. Built by Audi Hazael in Lagos, Nigeria.",
+    "Websites, web applications, business management systems and workflow automation for businesses in Nigeria and internationally.",
   author: { "@type": "Person", name: "Audi Hazael" },
   potentialAction: {
     "@type": "SearchAction",
@@ -74,31 +74,22 @@ const websiteSchema = {
 const professionalServiceSchema = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
-  name: "HazaelDevs",
+  name: "DigitalThrive",
+  "@id": "https://digitalthrive.com.ng/#organization",
   url: "https://digitalthrive.com.ng",
   logo: "https://digitalthrive.com.ng/Logo-Image.png",
   image: "https://digitalthrive.com.ng/og-preview.png",
   description:
-    "Website design, development, and business systems for small businesses and startups. Based in Lagos, Nigeria — serving clients globally.",
+    "Website design, custom web application development, business management systems, workflow automation and landing pages for businesses across Nigeria and internationally.",
   founder: {
     "@type": "Person",
     name: "Audi Hazael",
     sameAs: ["https://x.com/hazaeltweets", "https://github.com/AudiHazael"],
   },
-  address: {
-    "@type": "PostalAddress",
-    addressLocality: "Lagos",
-    addressCountry: "NG",
-  },
   areaServed: [
-    "Nigeria",
-    "United Kingdom",
-    "United States",
-    "Canada",
-    "Global",
+    { "@type": "Country", name: "Nigeria" },
+    { "@type": "Place", name: "Lagos, Nigeria" },
   ],
-  priceRange: "$300 – $1500+",
-  currenciesAccepted: "USD",
   hasOfferCatalog: {
     "@type": "OfferCatalog",
     name: "Services",

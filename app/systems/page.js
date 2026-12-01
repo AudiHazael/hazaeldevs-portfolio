@@ -13,15 +13,13 @@ const softwareServiceSchema = {
     "Design and development of internal tools, operations dashboards, and automated business workflows that replace manual processes and help businesses scale.",
   provider: {
     "@type": "ProfessionalService",
-    name: "HazaelDevs",
+    name: "DigitalThrive",
     url: "https://digitalthrive.com.ng",
     founder: { "@type": "Person", name: "Audi Hazael" },
-    areaServed: ["Nigeria", "Global"],
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Lagos",
-      addressCountry: "NG",
-    },
+    areaServed: [
+      { "@type": "Country", name: "Nigeria" },
+      { "@type": "Place", name: "Lagos, Nigeria" },
+    ],
   },
   hasOfferCatalog: {
     "@type": "OfferCatalog",
@@ -152,25 +150,25 @@ export const metadata = {
   alternates: { canonical: "https://digitalthrive.com.ng/systems" },
   openGraph: {
     type: "website",
-    title: "Business Systems & Workflow Development | HazaelDevs",
+    title: "Business Systems & Workflow Development | DigitalThrive",
     description:
       "Custom internal tools, operations dashboards, and workflow automation that replace manual processes.",
     url: "https://digitalthrive.com.ng/systems",
     images: [
       {
-        url: "/og-systems.png",
+        url: "/og-preview.png",
         width: 1200,
         height: 630,
-        alt: "HazaelDevs — Business Systems",
+        alt: "DigitalThrive — Business Systems",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Business Systems & Workflow Development | HazaelDevs",
+    title: "Business Systems & Workflow Development | DigitalThrive",
     description:
       "Custom internal tools, operations dashboards, and workflow automation that replace manual processes.",
-    images: ["/og-systems.png"],
+    images: ["/og-preview.png"],
   },
   other: {
     "schema-service": JSON.stringify(softwareServiceSchema),

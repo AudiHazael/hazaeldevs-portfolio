@@ -10,12 +10,12 @@ import Socials from "./Socials";
 // ─── CONFIG ──────────────────────────────────────────────────────────────────
 const config = {
   name: "Hazael Audi",
-  subheading: "Website & Systems Developer for Small Businesses",
+  subheading: "Website Design & Business Systems for Nigerian Businesses",
   location: "Based in Lagos, Nigeria · Working with clients worldwide",
-  headline: "Websites & Systems That",
-  headlineAccent: "Build Trust Online",
+  headline: "Websites and Business Systems That",
+  headlineAccent: "Help Businesses Grow",
   description:
-    "Your website should establish confidence before the first call. I design and build fast, credible websites, and the systems behind them, for small businesses and startups that want to look professional and be easy to work with.",
+    "DigitalThrive helps businesses across Nigeria establish credibility online, attract qualified enquiries and streamline operations with professional websites, custom web applications and business systems.",
   valuePoints: [
     "Confirm your credibility online",
     "Explain what you do clearly",

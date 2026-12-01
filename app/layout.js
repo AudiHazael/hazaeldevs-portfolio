@@ -21,12 +21,12 @@ export const metadata = {
   metadataBase: new URL("https://digitalthrive.com.ng"),
 
   title: {
-    default: "Web Designer & Developer for Small Businesses | HazaelDevs",
-    template: "%s | HazaelDevs",
+    default: "DigitalThrive | Website Design & Development in Nigeria",
+    template: "%s | DigitalThrive",
   },
 
   description:
-    "I build fast, conversion-focused websites, landing pages and business systems for startups and small businesses, working with clients worldwide.",
+    "DigitalThrive builds professional websites, custom web applications and business management systems to help businesses work smarter and grow.",
 
   keywords: [
     "web designer for small business",
@@ -37,7 +37,6 @@ export const metadata = {
     "landing page developer for lead generation",
     "workflow automation developer Nigeria",
     "hire Next.js developer",
-    "HazaellDevs",
     "Audi Hazael",
   ],
   authors: [{ name: "Audi Hazael", url: "https://digitalthrive.com.ng" }],
@@ -47,16 +46,16 @@ export const metadata = {
     type: "website",
     locale: "en_US",
     url: "https://digitalthrive.com.ng",
-    siteName: "HazaelDevs",
-    title: "Web Design & Business Systems Developer | HazaelDevs",
+    siteName: "DigitalThrive",
+    title: "DigitalThrive | Website Design & Development in Nigeria",
     description:
-      "Conversion-focused websites, landing pages, and business systems for small businesses and startups.",
+      "Professional websites, custom web applications and business systems for businesses across Nigeria and internationally.",
     images: [
       {
         url: "/opengraph-image.png",
         width: 1200,
         height: 630,
-        alt: "HazaelDevs — React Developer for Small Business Websites",
+        alt: "DigitalThrive — Website and Business Systems Development",
       },
     ],
     icons: {
@@ -66,12 +65,10 @@ export const metadata = {
 
   twitter: {
     card: "summary_large_image",
-    site: "@hazaeltweets",
-    creator: "@hazaeltweets",
-    title: "Web Design & Business Systems Developer | HazaelDevs",
+    title: "DigitalThrive | Website Design & Development in Nigeria",
     description:
-      "Conversion-focused websites, landing pages, and business systems for small businesses and startups.",
-    images: ["/hazaeldevs_og_preview.png"],
+      "Professional websites, custom web applications and business systems for businesses across Nigeria and internationally.",
+    images: ["/og-preview.png"],
   },
 
   robots: {

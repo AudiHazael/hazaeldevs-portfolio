@@ -16,7 +16,7 @@ const personSchema = {
     "Website and systems developer with 3 years of client work. Started with Figma and design, now builds full-stack platforms and business tools for small businesses and startups.",
   worksFor: {
     "@type": "Organization",
-    name: "HazaelDevs",
+    name: "DigitalThrive",
     url: "https://digitalthrive.com.ng",
   },
   address: {
@@ -61,7 +61,7 @@ export const metadata = {
     "Meet Audi Hazael, a Lagos-based web designer and business systems developer helping small businesses get more leads and run smoother operations.",
   keywords: [
     "Audi Hazael developer",
-    "HazaelDevs about",
+    "DigitalThrive about",
     "web designer Lagos Nigeria",
     "business systems developer Lagos",
     "small business website developer",
@@ -71,7 +71,7 @@ export const metadata = {
   alternates: { canonical: "https://digitalthrive.com.ng/about" },
   openGraph: {
     type: "website",
-    title: "About Audi Hazael | HazaelDevs",
+    title: "About DigitalThrive",
     description:
       "Lagos-based web designer and systems developer helping businesses get more leads and improve operations.",
     url: "https://digitalthrive.com.ng/about",
@@ -86,7 +86,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "About Audi Hazael | HazaelDevs",
+    title: "About DigitalThrive",
     description:
       "Lagos-based web designer and systems developer helping businesses get more leads and improve operations.",
     images: ["/og-preview.png"],

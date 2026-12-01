@@ -130,7 +130,7 @@ export default async function BlogPost({ params }) {
     },
     publisher: {
       "@type": "Organization",
-      name: "HazaelDevs",
+      name: "DigitalThrive",
       url: "https://digitalthrive.com.ng",
     },
     url: `https://digitalthrive.com.ng/blog/${post.slug}`,

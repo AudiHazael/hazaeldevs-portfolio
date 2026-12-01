@@ -22,14 +22,14 @@ export const metadata = {
   ],
   alternates: { canonical: "https://digitalthrive.com.ng/blog" },
   openGraph: {
-    title: "Blog | HazaelDevs",
+    title: "Blog | DigitalThrive",
     description:
       "Actionable guides on websites, SEO, lead generation, and business systems for small businesses.",
     url: "https://digitalthrive.com.ng/blog",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Blog | HazaelDevs",
+    title: "Blog | DigitalThrive",
     description:
       "Actionable guides on websites, SEO, lead generation, and business systems for small businesses.",
   },
@@ -38,13 +38,13 @@ export const metadata = {
 const blogSchema = {
   "@context": "https://schema.org",
   "@type": "Blog",
-  name: "HazaelDevs Blog",
+  name: "DigitalThrive Blog",
   url: "https://digitalthrive.com.ng/blog",
   description:
     "Actionable guides on small business websites, lead generation, and workflow systems.",
   publisher: {
     "@type": "Organization",
-    name: "HazaelDevs",
+    name: "DigitalThrive",
     url: "https://digitalthrive.com.ng",
   },
 };

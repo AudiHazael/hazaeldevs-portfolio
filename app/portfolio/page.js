@@ -8,7 +8,7 @@ import { ArrowLongRightIcon } from "@heroicons/react/24/outline";
 const portfolioSchema = {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
-  name: "HazaelDevs Portfolio",
+  name: "DigitalThrive Portfolio",
   description:
     "Websites, landing pages, and business systems built for small businesses and startups by Audi Hazael.",
   url: "https://digitalthrive.com.ng/portfolio",
@@ -17,7 +17,7 @@ const portfolioSchema = {
     name: "Audi Hazael",
     url: "https://digitalthrive.com.ng",
     jobTitle: "Website & Systems Developer",
-    worksFor: { "@type": "Organization", name: "HazaelDevs" },
+    worksFor: { "@type": "Organization", name: "DigitalThrive" },
   },
   mainEntity: {
     "@type": "ItemList",
@@ -92,7 +92,7 @@ export const metadata = {
   openGraph: {
     type: "website",
     title:
-      "Portfolio — Websites & Systems Built for Real Businesses | HazaelDevs",
+      "Portfolio — Websites & Systems Built for Real Businesses | DigitalThrive",
     description:
       "Real client websites, landing pages, and business systems built for small businesses and startups.",
     url: "https://digitalthrive.com.ng/portfolio",
@@ -101,13 +101,13 @@ export const metadata = {
         url: "/og-preview.png",
         width: 1200,
         height: 630,
-        alt: "HazaelDevs Portfolio",
+        alt: "DigitalThrive Portfolio",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Portfolio | HazaelDevs",
+    title: "Portfolio | DigitalThrive",
     description:
       "Real client websites, landing pages, and business systems built for small businesses and startups.",
     images: ["/og-preview.png"],

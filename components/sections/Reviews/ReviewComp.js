@@ -17,7 +17,7 @@ export default function Reviews() {
   const schema = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    name: "Haza’ElDevs Web Development",
+    name: "DigitalThrive Web Development",
     image: "https://digitalthrive.com.ng/og-preview.png",
     url: "https://digitalthrive.com.ng/",
 
@@ -39,7 +39,7 @@ export default function Reviews() {
 
       itemReviewed: {
         "@type": "Service",
-        name: "Haza’ElDevs Web Development",
+        name: "DigitalThrive Web Development",
       },
 
       author: {

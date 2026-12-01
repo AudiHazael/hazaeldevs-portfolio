@@ -36,12 +36,6 @@ export default function Reviews() {
     // Individual Reviews
     review: reviews.slice(0, 5).map((r) => ({
       "@type": "Review",
-
-      itemReviewed: {
-        "@type": "Service",
-        name: "DigitalThrive Web Development",
-      },
-
       author: {
         "@type": "Person",
         name: r.author,

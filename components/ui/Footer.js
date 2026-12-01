@@ -45,10 +45,10 @@ function Footer() {
         >
           <Link href="/" aria-label="DigitalThrive home">
             <Image
-              src="/Logo-Image.png"
+              src="/Logo.png"
               alt="DigitalThrive logo"
-              width={128}
-              height={128}
+              width={200}
+              height={200}
               className="h-10 w-auto object-contain"
               priority
             />

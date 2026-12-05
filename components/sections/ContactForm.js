@@ -206,7 +206,7 @@ export default function ContactForm() {
               </div>
               <h2 className="text-xl font-bold text-zinc-50">Message sent</h2>
               <p className="text-gray-400 text-sm leading-relaxed">
-                I&apos;ll get back to you within 24 hours with a clear next
+                I&apos;ll get back to you within the hour with a clear next
                 step.
               </p>
               <button

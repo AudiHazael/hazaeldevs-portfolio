@@ -89,7 +89,7 @@ export default function Navbar() {
             width={100}
             height={40}
             priority
-            className="h-6 sm:h-7 md:h-8 lg:h-10 w-auto object-contain"
+            className="h-7 md:h-10 lg:h-12 w-auto object-contain"
           />
         </Link>
 

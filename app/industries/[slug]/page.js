@@ -50,9 +50,7 @@ export default async function IndustryPage({ params }) {
     "@type": "Service",
     serviceType: `Website & Lead Generation System for ${industry.name}`,
     provider: {
-      "@type": "ProfessionalService",
-      name: "DigitalThrive",
-      url: "https://digitalthrive.com.ng",
+      "@id": "https://digitalthrive.com.ng/#organization",
     },
     areaServed: "Global",
     audience: {

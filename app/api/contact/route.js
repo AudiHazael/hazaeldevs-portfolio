@@ -39,7 +39,10 @@ function buildEmail({ name, email, subject, message }) {
               <tr>
                 <td style="background:linear-gradient(135deg,#7c3aed,#a21caf);padding:28px 32px;">
                   <p style="margin:0;color:#e9d5ff;font-size:11px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;">
-                    Haza&apos;ElDevs Portfolio
+                    DigitalThrive Contact Form
+                  </p>
+                  <p style="margin:4px 0 0;color:#e9d5ff;font-size:11px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;">
+                    You have a new message
                   </p>
                   <h1 style="margin:6px 0 0;color:#ffffff;font-size:22px;font-weight:700;">
                     New project enquiry

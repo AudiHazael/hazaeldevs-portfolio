@@ -21,10 +21,7 @@ const serviceSchema = {
   "@type": "Service",
   serviceType: "Web Design and Development",
   provider: {
-    "@type": "ProfessionalService",
-    name: "DigitalThrive",
-    url: "https://digitalthrive.com.ng",
-    founder: { "@type": "Person", name: "Audi Hazael" },
+    "@id": "https://digitalthrive.com.ng/#organization",
     areaServed: [
       { "@type": "Country", name: "Nigeria" },
       { "@type": "Place", name: "Lagos, Nigeria" },
@@ -158,11 +155,6 @@ export const metadata = {
     description:
       "Conversion-focused websites, landing pages, and business systems for small businesses and startups.",
     images: ["/og-preview.png"],
-  },
-  other: {
-    "schema-service": JSON.stringify(serviceSchema),
-    "schema-breadcrumb": JSON.stringify(breadcrumbSchema),
-    "schema-faq": JSON.stringify(faqSchema),
   },
 };
 

@@ -125,13 +125,11 @@ export default async function BlogPost({ params }) {
     datePublished: post.date,
     author: {
       "@type": "Person",
+      "@id": "https://digitalthrive.com.ng/about#person",
       name: "Audi Hazael",
-      url: "https://digitalthrive.com.ng",
     },
     publisher: {
-      "@type": "Organization",
-      name: "DigitalThrive",
-      url: "https://digitalthrive.com.ng",
+      "@id": "https://digitalthrive.com.ng/#organization",
     },
     url: `https://digitalthrive.com.ng/blog/${post.slug}`,
     keywords: post.tags?.join(", "),

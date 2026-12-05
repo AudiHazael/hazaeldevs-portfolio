@@ -14,10 +14,11 @@ const portfolioSchema = {
   url: "https://digitalthrive.com.ng/portfolio",
   author: {
     "@type": "Person",
+    "@id": "https://digitalthrive.com.ng/about#person",
     name: "Audi Hazael",
     url: "https://digitalthrive.com.ng",
     jobTitle: "Website & Systems Developer",
-    worksFor: { "@type": "Organization", name: "DigitalThrive" },
+    worksFor: { "@id": "https://digitalthrive.com.ng/#organization" },
   },
   mainEntity: {
     "@type": "ItemList",
@@ -31,7 +32,7 @@ const portfolioSchema = {
           description:
             "Full-stack logistics operator platform for the Nigerian haulage market.",
           url: "https://haulconnect.com.ng",
-          creator: { "@type": "Person", name: "Audi Hazael" },
+          creator: { "@id": "https://digitalthrive.com.ng/about#person" },
         },
       },
       {
@@ -111,10 +112,6 @@ export const metadata = {
     description:
       "Real client websites, landing pages, and business systems built for small businesses and startups.",
     images: ["/og-preview.png"],
-  },
-  other: {
-    "schema-portfolio": JSON.stringify(portfolioSchema),
-    "schema-breadcrumb": JSON.stringify(breadcrumbSchema),
   },
 };
 

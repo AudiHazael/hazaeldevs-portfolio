@@ -43,9 +43,7 @@ const blogSchema = {
   description:
     "Actionable guides on small business websites, lead generation, and workflow systems.",
   publisher: {
-    "@type": "Organization",
-    name: "DigitalThrive",
-    url: "https://digitalthrive.com.ng",
+    "@id": "https://digitalthrive.com.ng/#organization",
   },
 };
 

@@ -45,7 +45,7 @@ export const metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://digitalthrive.com.ng",
+    url: "https://digitalthrive.com.ng/",
     siteName: "DigitalThrive",
     title: "DigitalThrive | Website Design & Development in Nigeria",
     description:
@@ -58,9 +58,6 @@ export const metadata = {
         alt: "DigitalThrive — Website and Business Systems Development",
       },
     ],
-    icons: {
-      icon: "/icon.png",
-    },
   },
 
   twitter: {
@@ -83,9 +80,6 @@ export const metadata = {
     },
   },
 
-  alternates: {
-    canonical: "https://digitalthrive.com.ng",
-  },
 };
 
 export const viewport = {

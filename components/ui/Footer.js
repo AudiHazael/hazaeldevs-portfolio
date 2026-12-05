@@ -49,7 +49,7 @@ function Footer() {
               alt="DigitalThrive logo"
               width={200}
               height={200}
-              className="h-16 w-auto object-contain"
+              className="h-14 w-auto object-contain"
               priority
             />
           </Link>

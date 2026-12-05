@@ -17,7 +17,7 @@ export default function sitemap() {
   const posts = getAllPosts();
   const blogRoutes = posts.map((post) => ({
     url: `${baseUrl}/blog/${post.slug}`,
-    lastModified: new Date(post.date),
+    ...(post.updatedAt ? { lastModified: new Date(post.updatedAt) } : {}),
     priority: 0.7,
   }));
 

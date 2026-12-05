@@ -9,15 +9,14 @@ import IndustriesLinkOut from "@/components/industry/IndustriesLinkOut";
 const personSchema = {
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": "https://digitalthrive.com.ng/about#person",
   name: "Audi Hazael",
   url: "https://digitalthrive.com.ng",
   jobTitle: "Website & Systems Developer",
   description:
     "Website and systems developer with 3 years of client work. Started with Figma and design, now builds full-stack platforms and business tools for small businesses and startups.",
   worksFor: {
-    "@type": "Organization",
-    name: "DigitalThrive",
-    url: "https://digitalthrive.com.ng",
+    "@id": "https://digitalthrive.com.ng/#organization",
   },
   address: {
     "@type": "PostalAddress",
@@ -90,10 +89,6 @@ export const metadata = {
     description:
       "Lagos-based web designer and systems developer helping businesses get more leads and improve operations.",
     images: ["/og-preview.png"],
-  },
-  other: {
-    "schema-person": JSON.stringify(personSchema),
-    "schema-breadcrumb": JSON.stringify(breadcrumbSchema),
   },
 };
 

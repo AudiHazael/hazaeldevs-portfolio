@@ -34,7 +34,7 @@ export const metadata = {
     title: "DigitalThrive | Website Design & Development in Nigeria",
     description:
       "Professional websites, custom web applications and business management systems for businesses across Nigeria.",
-    url: "https://digitalthrive.com.ng",
+    url: "https://digitalthrive.com.ng/",
     images: [
       {
         url: "/og-preview.png",
@@ -59,11 +59,13 @@ export const metadata = {
 const websiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
+  "@id": "https://digitalthrive.com.ng/#website",
   name: "DigitalThrive",
-  url: "https://digitalthrive.com.ng",
+  url: "https://digitalthrive.com.ng/",
   description:
     "Websites, web applications, business management systems and workflow automation for businesses in Nigeria and internationally.",
-  author: { "@type": "Person", name: "Audi Hazael" },
+  author: { "@id": "https://digitalthrive.com.ng/about#person" },
+  publisher: { "@id": "https://digitalthrive.com.ng/#organization" },
   potentialAction: {
     "@type": "SearchAction",
     target: "https://digitalthrive.com.ng/?s={search_term_string}",
@@ -76,13 +78,14 @@ const professionalServiceSchema = {
   "@type": "ProfessionalService",
   name: "DigitalThrive",
   "@id": "https://digitalthrive.com.ng/#organization",
-  url: "https://digitalthrive.com.ng",
-  logo: "https://digitalthrive.com.ng/Logo-Image.png",
+  url: "https://digitalthrive.com.ng/",
+  logo: "https://digitalthrive.com.ng/logo.png",
   image: "https://digitalthrive.com.ng/og-preview.png",
   description:
     "Website design, custom web application development, business management systems, workflow automation and landing pages for businesses across Nigeria and internationally.",
   founder: {
     "@type": "Person",
+    "@id": "https://digitalthrive.com.ng/about#person",
     name: "Audi Hazael",
     sameAs: ["https://x.com/hazaeltweets", "https://github.com/AudiHazael"],
   },
@@ -115,7 +118,6 @@ const professionalServiceSchema = {
       },
     ],
   },
-  sameAs: ["https://x.com/hazaeltweets", "https://github.com/AudiHazael"],
 };
 
 // ─── PAGE ────────────────────────────────────────────────────────────────────

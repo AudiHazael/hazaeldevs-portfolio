@@ -7,13 +7,12 @@ import { ArrowLongRightIcon } from "@heroicons/react/24/outline";
 const personSchema = {
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": "https://digitalthrive.com.ng/about#person",
   name: "Audi Hazael",
   url: "https://digitalthrive.com.ng",
   jobTitle: "Website & Systems Developer",
   worksFor: {
-    "@type": "Organization",
-    name: "DigitalThrive",
-    url: "https://digitalthrive.com.ng",
+    "@id": "https://digitalthrive.com.ng/#organization",
   },
   address: {
     "@type": "PostalAddress",
@@ -36,7 +35,7 @@ const contactPageSchema = {
   description:
     "Contact Audi Hazael for website design, development, and business systems work.",
   url: "https://digitalthrive.com.ng/contact",
-  mainEntity: { "@type": "Person", name: "Audi Hazael" },
+  mainEntity: { "@id": "https://digitalthrive.com.ng/about#person" },
 };
 
 const breadcrumbSchema = {
@@ -126,12 +125,6 @@ export const metadata = {
     description:
       "Need a website or business workflow system? Send your project brief and get a response within 24 hours.",
     images: ["/og-preview.png"],
-  },
-  other: {
-    "schema-person": JSON.stringify(personSchema),
-    "schema-contact": JSON.stringify(contactPageSchema),
-    "schema-breadcrumb": JSON.stringify(breadcrumbSchema),
-    "schema-faq": JSON.stringify(faqSchema),
   },
 };
 

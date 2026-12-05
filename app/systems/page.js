@@ -11,16 +11,7 @@ const softwareServiceSchema = {
   name: "Business Systems Development",
   description:
     "Design and development of internal tools, operations dashboards, and automated business workflows that replace manual processes and help businesses scale.",
-  provider: {
-    "@type": "ProfessionalService",
-    name: "DigitalThrive",
-    url: "https://digitalthrive.com.ng",
-    founder: { "@type": "Person", name: "Audi Hazael" },
-    areaServed: [
-      { "@type": "Country", name: "Nigeria" },
-      { "@type": "Place", name: "Lagos, Nigeria" },
-    ],
-  },
+  provider: { "@id": "https://digitalthrive.com.ng/#organization" },
   hasOfferCatalog: {
     "@type": "OfferCatalog",
     name: "Systems & Workflow Services",
@@ -58,6 +49,7 @@ const haulConnectAppSchema = {
     "A full-stack logistics operator platform for the Nigerian haulage market. Includes a public website, operations dashboard, carrier management, PDF generation, and transactional email system.",
   author: {
     "@type": "Person",
+    "@id": "https://digitalthrive.com.ng/about#person",
     name: "Audi Hazael",
     url: "https://digitalthrive.com.ng",
   },
@@ -169,12 +161,6 @@ export const metadata = {
     description:
       "Custom internal tools, operations dashboards, and workflow automation that replace manual processes.",
     images: ["/og-preview.png"],
-  },
-  other: {
-    "schema-service": JSON.stringify(softwareServiceSchema),
-    "schema-app": JSON.stringify(haulConnectAppSchema),
-    "schema-breadcrumb": JSON.stringify(breadcrumbSchema),
-    "schema-faq": JSON.stringify(faqSchema),
   },
 };
 

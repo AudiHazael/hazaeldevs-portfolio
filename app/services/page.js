@@ -21,7 +21,7 @@ const serviceSchema = {
   "@type": "Service",
   serviceType: "Web Design and Development",
   provider: {
-    "@id": "https://digitalthrive.com.ng/#organization",
+    "@id": "https://www.digitalthrive.com.ng/#organization",
     areaServed: [
       { "@type": "Country", name: "Nigeria" },
       { "@type": "Place", name: "Lagos, Nigeria" },
@@ -78,13 +78,13 @@ const breadcrumbSchema = {
       "@type": "ListItem",
       position: 1,
       name: "Home",
-      item: "https://digitalthrive.com.ng",
+      item: "https://www.digitalthrive.com.ng",
     },
     {
       "@type": "ListItem",
       position: 2,
       name: "Services",
-      item: "https://digitalthrive.com.ng/services",
+      item: "https://www.digitalthrive.com.ng/services",
     },
   ],
 };
@@ -133,13 +133,13 @@ export const metadata = {
     "landing page design services",
     "sales funnel development",
   ],
-  alternates: { canonical: "https://digitalthrive.com.ng/services" },
+  alternates: { canonical: "https://www.digitalthrive.com.ng/services" },
   openGraph: {
     type: "website",
     title: "Website Design & Development Services | DigitalThrive",
     description:
       "Conversion-focused websites, landing pages, and business systems for small businesses and startups.",
-    url: "https://digitalthrive.com.ng/services",
+    url: "https://www.digitalthrive.com.ng/services",
     images: [
       {
         url: "/og-preview.png",

@@ -2,7 +2,7 @@ import { getAllPosts } from "@/lib/blog";
 import { industries } from "@/lib/industries-data";
 
 export default function sitemap() {
-  const baseUrl = "https://digitalthrive.com.ng";
+  const baseUrl = "https://www.digitalthrive.com.ng";
 
   const staticRoutes = [
     { url: baseUrl, priority: 1.0 },

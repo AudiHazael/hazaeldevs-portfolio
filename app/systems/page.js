@@ -11,7 +11,7 @@ const softwareServiceSchema = {
   name: "Business Systems Development",
   description:
     "Design and development of internal tools, operations dashboards, and automated business workflows that replace manual processes and help businesses scale.",
-  provider: { "@id": "https://digitalthrive.com.ng/#organization" },
+  provider: { "@id": "https://www.digitalthrive.com.ng/#organization" },
   hasOfferCatalog: {
     "@type": "OfferCatalog",
     name: "Systems & Workflow Services",
@@ -49,9 +49,9 @@ const haulConnectAppSchema = {
     "A full-stack logistics operator platform for the Nigerian haulage market. Includes a public website, operations dashboard, carrier management, PDF generation, and transactional email system.",
   author: {
     "@type": "Person",
-    "@id": "https://digitalthrive.com.ng/about#person",
+    "@id": "https://www.digitalthrive.com.ng/about#person",
     name: "Audi Hazael",
-    url: "https://digitalthrive.com.ng",
+    url: "https://www.digitalthrive.com.ng",
   },
   featureList: [
     "Dual Kanban pipeline for leads and jobs",
@@ -78,13 +78,13 @@ const breadcrumbSchema = {
       "@type": "ListItem",
       position: 1,
       name: "Home",
-      item: "https://digitalthrive.com.ng",
+      item: "https://www.digitalthrive.com.ng",
     },
     {
       "@type": "ListItem",
       position: 2,
       name: "Systems",
-      item: "https://digitalthrive.com.ng/systems",
+      item: "https://www.digitalthrive.com.ng/systems",
     },
   ],
 };
@@ -139,13 +139,13 @@ export const metadata = {
     "business process automation Nigeria",
     "replace Airtable with custom dashboard",
   ],
-  alternates: { canonical: "https://digitalthrive.com.ng/systems" },
+  alternates: { canonical: "https://www.digitalthrive.com.ng/systems" },
   openGraph: {
     type: "website",
     title: "Business Systems & Workflow Development | DigitalThrive",
     description:
       "Custom internal tools, operations dashboards, and workflow automation that replace manual processes.",
-    url: "https://digitalthrive.com.ng/systems",
+    url: "https://www.digitalthrive.com.ng/systems",
     images: [
       {
         url: "/og-preview.png",

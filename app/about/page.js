@@ -9,14 +9,14 @@ import IndustriesLinkOut from "@/components/industry/IndustriesLinkOut";
 const personSchema = {
   "@context": "https://schema.org",
   "@type": "Person",
-  "@id": "https://digitalthrive.com.ng/about#person",
+  "@id": "https://www.digitalthrive.com.ng/about#person",
   name: "Audi Hazael",
-  url: "https://digitalthrive.com.ng",
+  url: "https://www.digitalthrive.com.ng",
   jobTitle: "Website & Systems Developer",
   description:
     "Website and systems developer with 3 years of client work. Started with Figma and design, now builds full-stack platforms and business tools for small businesses and startups.",
   worksFor: {
-    "@id": "https://digitalthrive.com.ng/#organization",
+    "@id": "https://www.digitalthrive.com.ng/#organization",
   },
   address: {
     "@type": "PostalAddress",
@@ -43,13 +43,13 @@ const breadcrumbSchema = {
       "@type": "ListItem",
       position: 1,
       name: "Home",
-      item: "https://digitalthrive.com.ng",
+      item: "https://www.digitalthrive.com.ng",
     },
     {
       "@type": "ListItem",
       position: 2,
       name: "About",
-      item: "https://digitalthrive.com.ng/about",
+      item: "https://www.digitalthrive.com.ng/about",
     },
   ],
 };
@@ -67,13 +67,13 @@ export const metadata = {
     "Next.js developer background",
     "freelance developer Nigeria story",
   ],
-  alternates: { canonical: "https://digitalthrive.com.ng/about" },
+  alternates: { canonical: "https://www.digitalthrive.com.ng/about" },
   openGraph: {
     type: "website",
     title: "About DigitalThrive",
     description:
       "Lagos-based web designer and systems developer helping businesses get more leads and improve operations.",
-    url: "https://digitalthrive.com.ng/about",
+    url: "https://www.digitalthrive.com.ng/about",
     images: [
       {
         url: "/og-preview.png",

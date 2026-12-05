@@ -106,7 +106,7 @@ function buildEmail({ name, email, subject, message }) {
                 <td style="padding:20px 32px;border-top:1px solid #27272a;">
                   <p style="margin:0;color:#52525b;font-size:12px;">
                     Sent from the contact form at
-                    <a href="https://digitalthrive.com.ng" style="color:#7c3aed;text-decoration:none;">digitalthrive.com.ng</a>
+                    <a href="https://www.digitalthrive.com.ng" style="color:#7c3aed;text-decoration:none;">www.digitalthrive.com.ng</a>
                   </p>
                 </td>
               </tr>

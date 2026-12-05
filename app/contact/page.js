@@ -7,12 +7,12 @@ import { ArrowLongRightIcon } from "@heroicons/react/24/outline";
 const personSchema = {
   "@context": "https://schema.org",
   "@type": "Person",
-  "@id": "https://digitalthrive.com.ng/about#person",
+  "@id": "https://www.digitalthrive.com.ng/about#person",
   name: "Audi Hazael",
-  url: "https://digitalthrive.com.ng",
+  url: "https://www.digitalthrive.com.ng",
   jobTitle: "Website & Systems Developer",
   worksFor: {
-    "@id": "https://digitalthrive.com.ng/#organization",
+    "@id": "https://www.digitalthrive.com.ng/#organization",
   },
   address: {
     "@type": "PostalAddress",
@@ -34,8 +34,8 @@ const contactPageSchema = {
   name: "Work With DigitalThrive",
   description:
     "Contact Audi Hazael for website design, development, and business systems work.",
-  url: "https://digitalthrive.com.ng/contact",
-  mainEntity: { "@id": "https://digitalthrive.com.ng/about#person" },
+  url: "https://www.digitalthrive.com.ng/contact",
+  mainEntity: { "@id": "https://www.digitalthrive.com.ng/about#person" },
 };
 
 const breadcrumbSchema = {
@@ -46,13 +46,13 @@ const breadcrumbSchema = {
       "@type": "ListItem",
       position: 1,
       name: "Home",
-      item: "https://digitalthrive.com.ng",
+      item: "https://www.digitalthrive.com.ng",
     },
     {
       "@type": "ListItem",
       position: 2,
       name: "Contact",
-      item: "https://digitalthrive.com.ng/contact",
+      item: "https://www.digitalthrive.com.ng/contact",
     },
   ],
 };
@@ -103,13 +103,13 @@ export const metadata = {
     "business systems consultant Nigeria",
     "web developer contact Lagos",
   ],
-  alternates: { canonical: "https://digitalthrive.com.ng/contact" },
+  alternates: { canonical: "https://www.digitalthrive.com.ng/contact" },
   openGraph: {
     type: "website",
     title: "Work With DigitalThrive",
     description:
       "Need a website or business workflow system? Send your project brief and get a response within 24 hours.",
-    url: "https://digitalthrive.com.ng/contact",
+    url: "https://www.digitalthrive.com.ng/contact",
     images: [
       {
         url: "/og-preview.png",

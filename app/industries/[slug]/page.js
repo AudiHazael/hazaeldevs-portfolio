@@ -18,7 +18,7 @@ export async function generateMetadata({ params }) {
   const industry = getIndustryBySlug(slug);
   if (!industry) return {};
 
-  const url = `https://digitalthrive.com.ng/industries/${industry.slug}`;
+  const url = `https://www.digitalthrive.com.ng/industries/${industry.slug}`;
 
   return {
     title: industry.metaTitle,
@@ -50,7 +50,7 @@ export default async function IndustryPage({ params }) {
     "@type": "Service",
     serviceType: `Website & Lead Generation System for ${industry.name}`,
     provider: {
-      "@id": "https://digitalthrive.com.ng/#organization",
+      "@id": "https://www.digitalthrive.com.ng/#organization",
     },
     areaServed: "Global",
     audience: {

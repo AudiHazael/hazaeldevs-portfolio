@@ -20,12 +20,12 @@ export const metadata = {
     "small business SEO content",
     "website strategy for startups",
   ],
-  alternates: { canonical: "https://digitalthrive.com.ng/blog" },
+  alternates: { canonical: "https://www.digitalthrive.com.ng/blog" },
   openGraph: {
     title: "Blog | DigitalThrive",
     description:
       "Actionable guides on websites, SEO, lead generation, and business systems for small businesses.",
-    url: "https://digitalthrive.com.ng/blog",
+    url: "https://www.digitalthrive.com.ng/blog",
   },
   twitter: {
     card: "summary_large_image",
@@ -39,11 +39,11 @@ const blogSchema = {
   "@context": "https://schema.org",
   "@type": "Blog",
   name: "DigitalThrive Blog",
-  url: "https://digitalthrive.com.ng/blog",
+  url: "https://www.digitalthrive.com.ng/blog",
   description:
     "Actionable guides on small business websites, lead generation, and workflow systems.",
   publisher: {
-    "@id": "https://digitalthrive.com.ng/#organization",
+    "@id": "https://www.digitalthrive.com.ng/#organization",
   },
 };
 
@@ -55,13 +55,13 @@ const breadcrumbSchema = {
       "@type": "ListItem",
       position: 1,
       name: "Home",
-      item: "https://digitalthrive.com.ng",
+      item: "https://www.digitalthrive.com.ng",
     },
     {
       "@type": "ListItem",
       position: 2,
       name: "Blog",
-      item: "https://digitalthrive.com.ng/blog",
+      item: "https://www.digitalthrive.com.ng/blog",
     },
   ],
 };

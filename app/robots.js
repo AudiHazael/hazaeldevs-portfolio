@@ -23,7 +23,7 @@ export default function robots() {
         allow: ["/", "/llms.txt", "/llms-full.txt"],
       },
     ],
-    sitemap: "https://digitalthrive.com.ng/sitemap.xml",
-    host: "https://digitalthrive.com.ng",
+    sitemap: "https://www.digitalthrive.com.ng/sitemap.xml",
+    host: "https://www.digitalthrive.com.ng",
   };
 }

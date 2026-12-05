@@ -5,7 +5,7 @@ export const runtime = "nodejs";
 export const revalidate = 3600;
 
 export function GET() {
-  const baseUrl = "https://digitalthrive.com.ng";
+  const baseUrl = "https://www.digitalthrive.com.ng";
   const posts = getAllPosts();
 
   const staticPages = [

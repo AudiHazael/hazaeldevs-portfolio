@@ -11,14 +11,14 @@ const portfolioSchema = {
   name: "DigitalThrive Portfolio",
   description:
     "Websites, landing pages, and business systems built for small businesses and startups by Audi Hazael.",
-  url: "https://digitalthrive.com.ng/portfolio",
+  url: "https://www.digitalthrive.com.ng/portfolio",
   author: {
     "@type": "Person",
-    "@id": "https://digitalthrive.com.ng/about#person",
+    "@id": "https://www.digitalthrive.com.ng/about#person",
     name: "Audi Hazael",
-    url: "https://digitalthrive.com.ng",
+    url: "https://www.digitalthrive.com.ng",
     jobTitle: "Website & Systems Developer",
-    worksFor: { "@id": "https://digitalthrive.com.ng/#organization" },
+    worksFor: { "@id": "https://www.digitalthrive.com.ng/#organization" },
   },
   mainEntity: {
     "@type": "ItemList",
@@ -32,7 +32,7 @@ const portfolioSchema = {
           description:
             "Full-stack logistics operator platform for the Nigerian haulage market.",
           url: "https://haulconnect.com.ng",
-          creator: { "@id": "https://digitalthrive.com.ng/about#person" },
+          creator: { "@id": "https://www.digitalthrive.com.ng/about#person" },
         },
       },
       {
@@ -65,13 +65,13 @@ const breadcrumbSchema = {
       "@type": "ListItem",
       position: 1,
       name: "Home",
-      item: "https://digitalthrive.com.ng",
+      item: "https://www.digitalthrive.com.ng",
     },
     {
       "@type": "ListItem",
       position: 2,
       name: "Portfolio",
-      item: "https://digitalthrive.com.ng/portfolio",
+      item: "https://www.digitalthrive.com.ng/portfolio",
     },
   ],
 };
@@ -89,14 +89,14 @@ export const metadata = {
     "HaulConnect logistics platform",
     "business systems developer portfolio",
   ],
-  alternates: { canonical: "https://digitalthrive.com.ng/portfolio" },
+  alternates: { canonical: "https://www.digitalthrive.com.ng/portfolio" },
   openGraph: {
     type: "website",
     title:
       "Portfolio — Websites & Systems Built for Real Businesses | DigitalThrive",
     description:
       "Real client websites, landing pages, and business systems built for small businesses and startups.",
-    url: "https://digitalthrive.com.ng/portfolio",
+    url: "https://www.digitalthrive.com.ng/portfolio",
     images: [
       {
         url: "/og-preview.png",

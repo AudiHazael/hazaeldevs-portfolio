@@ -129,7 +129,7 @@ function Footer() {
           <p>
             © {new Date().getFullYear()} DigitalThrive · Built by{" "}
             <a
-              href="https://digitalthrive.com.ng/"
+              href="https://www.digitalthrive.com.ng/"
               target="_blank"
               rel="noreferrer"
               className="text-indigo-400 hover:underline"

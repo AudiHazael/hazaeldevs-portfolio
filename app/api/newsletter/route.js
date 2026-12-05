@@ -66,7 +66,7 @@ export async function POST(req) {
                     <p style="margin:0 0 24px;color:#d4d4d8;font-size:15px;line-height:1.7;">
                       No fluff, no weekly roundups. Just the post, when it&apos;s ready.
                     </p>
-                    <a href="https://digitalthrive.com.ng/blog"
+                    <a href="https://www.digitalthrive.com.ng/blog"
                       style="display:inline-block;background:linear-gradient(135deg,#7c3aed,#a21caf);color:#ffffff;font-size:14px;font-weight:600;text-decoration:none;padding:12px 24px;border-radius:100px;">
                       Read the blog →
                     </a>
@@ -75,7 +75,7 @@ export async function POST(req) {
                 <tr>
                   <td style="padding:20px 32px;border-top:1px solid #27272a;">
                     <p style="margin:0;color:#52525b;font-size:12px;">
-                      You subscribed at <a href="https://digitalthrive.com.ng" style="color:#7c3aed;text-decoration:none;">digitalthrive.com.ng</a>.
+                      You subscribed at <a href="https://www.digitalthrive.com.ng" style="color:#7c3aed;text-decoration:none;">www.digitalthrive.com.ng</a>.
                       Don&apos;t want these? You can unsubscribe at any time.
                     </p>
                   </td>

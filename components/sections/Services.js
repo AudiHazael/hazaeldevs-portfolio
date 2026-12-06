@@ -227,7 +227,7 @@ function Services({ showHeading = false }) {
         {/* Secondary CTA */}
         <motion.div
           {...reveal}
-          className="mt-8 flex flex-col gap-4 rounded-2xl border border-purple-300/15 bg-purple-500/5.5 p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8"
+          className="mt-8 flex flex-col gap-4 rounded-2xl border border-purple-300/5 bg-purple-300/5.5 p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8"
         >
           <div>
             <h3 className="text-lg font-semibold text-white sm:text-xl">

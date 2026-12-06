@@ -105,9 +105,9 @@ export default function Hero() {
 
         <div className="absolute inset-0 bg-gradient-to-r from-[#09090F]/95 via-[#09090F]/80 to-[#09090F]/55" />
 
-        <div className="absolute -left-40 top-1/4 h-96 w-96 rounded-full bg-purple-600/15 blur-[120px]" />
+        {/* <div className="absolute -left-40 top-1/4 h-96 w-96 rounded-full bg-purple-600/15 blur-[120px]" />
 
-        <div className="absolute -bottom-40 right-0 h-96 w-96 rounded-full bg-fuchsia-600/10 blur-[120px]" />
+        <div className="absolute -bottom-40 right-0 h-96 w-96 rounded-full bg-fuchsia-600/10 blur-[120px]" /> */}
       </div>
 
       {/* Social links */}

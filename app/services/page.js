@@ -3,7 +3,6 @@ import Footer from "@/components/ui/Footer";
 import CTA from "@/components/sections/CTA";
 import IndustriesLinkOut from "@/components/industry/IndustriesLinkOut";
 import Image from "next/image";
-import Link from "next/link";
 import { ArrowLongRightIcon } from "@heroicons/react/24/outline";
 import {
   GlobeAltIcon,
@@ -13,61 +12,97 @@ import {
   BoltIcon,
   MagnifyingGlassIcon,
   ClipboardDocumentCheckIcon,
+  CodeBracketIcon,
+  Cog6ToothIcon,
 } from "@heroicons/react/24/outline";
 
-// ─── SCHEMAS ─────────────────────────────────────────────────────────────────
+// ─── STRUCTURED DATA ─────────────────────────────────────────────────────────
+
 const serviceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
-  serviceType: "Web Design and Development",
+  name: "Digital Solutions for Businesses",
+  serviceType:
+    "Website development, custom web applications, business management systems, workflow automation and digital marketing experiences",
+  description:
+    "DigitalThrive provides integrated digital solutions that help businesses establish their online presence, streamline operations and build systems that support growth.",
   provider: {
     "@id": "https://www.digitalthrive.com.ng/#organization",
-    areaServed: [
-      { "@type": "Country", name: "Nigeria" },
-      { "@type": "Place", name: "Lagos, Nigeria" },
-    ],
   },
-  hasOfferCatalog: {
-    "@type": "OfferCatalog",
-    name: "Website & Systems Packages",
-    itemListElement: [
-      {
-        "@type": "Offer",
-        name: "Starter Website",
-        description:
-          "1–3 page mobile-responsive website with contact form and basic SEO.",
-        priceSpecification: {
-          "@type": "PriceSpecification",
-          priceCurrency: "USD",
-          minPrice: "300",
-          maxPrice: "500",
+  areaServed: [
+    { "@type": "Country", name: "Nigeria" },
+    { "@type": "Place", name: "Lagos, Nigeria" },
+    { "@type": "Place", name: "International" },
+  ],
+  hasOfferCatalog: [
+    {
+      "@type": "OfferCatalog",
+      name: "DigitalThrive Services",
+      itemListElement: [
+        {
+          "@type": "OfferCatalog",
+          name: "Website Design and Development",
         },
-      },
-      {
-        "@type": "Offer",
-        name: "Standard Website",
-        description:
-          "4–6 page custom-designed website, SEO optimised, CMS if needed.",
-        priceSpecification: {
-          "@type": "PriceSpecification",
-          priceCurrency: "USD",
-          minPrice: "600",
-          maxPrice: "1200",
+        {
+          "@type": "OfferCatalog",
+          name: "Custom Web Applications",
         },
-      },
-      {
-        "@type": "Offer",
-        name: "Growth Website & Systems",
-        description:
-          "6+ pages, animations, integrations, business workflow systems, and ongoing support.",
-        priceSpecification: {
-          "@type": "PriceSpecification",
-          priceCurrency: "USD",
-          minPrice: "1500",
+        {
+          "@type": "OfferCatalog",
+          name: "Business Management Systems",
         },
-      },
-    ],
-  },
+        {
+          "@type": "OfferCatalog",
+          name: "Workflow Automation and Integrations",
+        },
+        {
+          "@type": "OfferCatalog",
+          name: "Landing Pages and Sales Funnels",
+        },
+      ],
+    },
+    {
+      "@type": "OfferCatalog",
+      name: "Website Packages",
+      itemListElement: [
+        {
+          "@type": "Offer",
+          name: "Starter Website",
+          description:
+            "A 1–3 page mobile-responsive website with a contact form and basic on-page SEO.",
+          priceSpecification: {
+            "@type": "PriceSpecification",
+            priceCurrency: "USD",
+            minPrice: 300,
+            maxPrice: 500,
+          },
+        },
+        {
+          "@type": "Offer",
+          name: "Standard Website",
+          description:
+            "A 4–6 page custom-designed website with SEO optimisation and an optional CMS.",
+          priceSpecification: {
+            "@type": "PriceSpecification",
+            priceCurrency: "USD",
+            minPrice: 600,
+            maxPrice: 1200,
+          },
+        },
+        {
+          "@type": "Offer",
+          name: "Growth Website",
+          description:
+            "A larger website with integrations, animations and optional business systems.",
+          priceSpecification: {
+            "@type": "PriceSpecification",
+            priceCurrency: "USD",
+            minPrice: 1500,
+          },
+        },
+      ],
+    },
+  ],
 };
 
 const breadcrumbSchema = {
@@ -95,116 +130,170 @@ const faqSchema = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "How much does a small business website cost?",
+      name: "What digital services does DigitalThrive provide?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Starter websites typically range from $300 to $500, while standard websites range from $600 to $1,200 depending on scope.",
+        text: "DigitalThrive provides website design and development, custom web applications, business management systems, workflow automation and integrations, and landing pages and sales funnels.",
       },
     },
     {
       "@type": "Question",
-      name: "Do you build landing pages for lead generation?",
+      name: "How much does a business website cost?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes. Landing pages are designed around a single conversion goal such as bookings, enquiries, or signups.",
+        text: "Starter website packages typically range from $300 to $500, while Standard packages range from $600 to $1,200. Larger website projects start from $1,500. Final pricing depends on the project scope and requirements.",
       },
     },
     {
       "@type": "Question",
-      name: "Do you work with businesses outside Nigeria?",
+      name: "Does DigitalThrive build custom business software?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes. Projects are delivered remotely for clients in Nigeria and internationally.",
+        text: "Yes. DigitalThrive develops custom web applications, internal management systems, operational dashboards and workflow integrations based on a business's requirements.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Does DigitalThrive work with businesses outside Nigeria?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Yes. DigitalThrive works remotely with businesses in Nigeria and internationally.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "How does a project begin?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Projects begin with a discussion of the business, its requirements and desired outcomes. DigitalThrive then defines the scope, timeline and quotation before development begins.",
       },
     },
   ],
 };
 
+// ─── SEO METADATA ────────────────────────────────────────────────────────────
+
 export const metadata = {
-  title: "Website Design & Development Services in Nigeria",
+  title: "Digital Solutions & Website Development Services | DigitalThrive",
   description:
-    "DigitalThrive provides professional website design, custom web development, landing pages and sales funnels for businesses across Nigeria.",
+    "DigitalThrive provides website development, custom web applications, business management systems and workflow automation for businesses in Nigeria and beyond.",
   keywords: [
+    "digital solutions company in Nigeria",
+    "technology company in Nigeria",
     "website design company in Nigeria",
     "website development company in Nigeria",
-    "professional website design in Nigeria",
-    "website designers in Lagos",
-    "business website design",
+    "custom web application development",
+    "business management systems",
+    "business process automation",
+    "workflow automation services",
     "landing page design services",
-    "sales funnel development",
+    "website designers in Lagos",
   ],
-  alternates: { canonical: "https://www.digitalthrive.com.ng/services" },
+  alternates: {
+    canonical: "https://www.digitalthrive.com.ng/services",
+  },
   openGraph: {
     type: "website",
-    title: "Website Design & Development Services | DigitalThrive",
+    title: "Digital Solutions & Technology Services | DigitalThrive",
     description:
-      "Conversion-focused websites, landing pages, and business systems for small businesses and startups.",
+      "Websites, custom applications, business systems and workflow automation designed to help businesses grow and operate more effectively.",
     url: "https://www.digitalthrive.com.ng/services",
     images: [
       {
         url: "/og-preview.png",
         width: 1200,
         height: 630,
-        alt: "DigitalThrive website and development services",
+        alt: "DigitalThrive digital solutions and technology services",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Website Design & Development Services | DigitalThrive",
+    title: "Digital Solutions & Technology Services | DigitalThrive",
     description:
-      "Conversion-focused websites, landing pages, and business systems for small businesses and startups.",
+      "Websites, custom applications, business systems and workflow automation for modern businesses.",
     images: ["/og-preview.png"],
   },
 };
 
 // ─── DATA ────────────────────────────────────────────────────────────────────
+
 const offerings = [
   {
     icon: GlobeAltIcon,
-    tag: "Most popular",
-    title: "Business Website",
-    desc: "A clear, professional website that helps people quickly understand who you are, what you do, and how to get in touch — before the first call.",
+    tag: "Core service",
+    title: "Website Design & Development",
+    desc: "Build a professional online presence that communicates your value, establishes credibility and gives potential customers a clear way to engage with your business.",
     deliverables: [
-      "Up to 6 pages, fully responsive",
-      "Service pages written for real visitors",
-      "Contact and enquiry flow",
-      "Basic on-page SEO",
-      "Mobile-first design",
+      "Business and corporate websites",
+      "Service and industry-specific pages",
+      "Responsive layouts for mobile and desktop",
+      "Contact forms and enquiry flows",
+      "Technical and on-page SEO foundations",
     ],
     img: "/business.png",
-    cta: "Start with a website",
+    cta: "Discuss your website",
+  },
+  {
+    icon: CodeBracketIcon,
+    tag: null,
+    title: "Custom Web Applications",
+    desc: "When off-the-shelf tools do not fit the way your business works, a custom web application can bring your processes, information and users into one purpose-built digital environment.",
+    deliverables: [
+      "Custom business web applications",
+      "User accounts and access-controlled areas",
+      "Interactive forms and data collection",
+      "Application dashboards and interfaces",
+      "Third-party API integrations",
+    ],
+    img: "/ecommerce.png",
+    cta: "Discuss an application",
+  },
+  {
+    icon: CpuChipIcon,
+    tag: null,
+    title: "Business Management Systems",
+    desc: "Bring important business activities into a more organised system. Replace scattered records and disconnected spreadsheets with tools that make information easier to manage and work easier to track.",
+    deliverables: [
+      "Administrative dashboards",
+      "Customer and lead management",
+      "Order and workflow tracking",
+      "Business reporting and data management",
+      "PDF and document generation",
+    ],
+    img: "/ecommerce.png",
+    cta: "Discuss a business system",
+    ctaHref: "/systems",
+  },
+  {
+    icon: Cog6ToothIcon,
+    tag: "Efficiency",
+    title: "Workflow Automation & Integrations",
+    desc: "Reduce repetitive administrative work by connecting the tools your business uses and automating routine steps. Make information move more efficiently between people, platforms and processes.",
+    deliverables: [
+      "Automated email notifications",
+      "Form and enquiry processing",
+      "WhatsApp workflow integrations",
+      "Data transfer between connected tools",
+      "Automated document and report generation",
+    ],
+    img: "/ecommerce.png",
+    cta: "Explore automation",
   },
   {
     icon: MegaphoneIcon,
     tag: null,
     title: "Landing Pages & Sales Funnels",
-    desc: "A single-purpose page with one clear goal — a booking, a sign-up, a quote request. Designed to explain fast and convert.",
+    desc: "Give a product, service or campaign a focused digital experience. Each page is structured around a clear action, helping visitors understand the offer and take the next step.",
     deliverables: [
-      "One focused conversion goal",
-      "Benefit-led copywriting structure",
-      "Mobile-optimised layout",
-      "Fast load, easy to share",
-      "Analytics-ready",
+      "Campaign and promotional landing pages",
+      "Lead-generation pages",
+      "Booking and enquiry flows",
+      "Conversion-focused content structure",
+      "Analytics-ready implementation",
     ],
     img: "/landing.png",
     cta: "Build a landing page",
-  },
-  {
-    icon: CpuChipIcon,
-    tag: "New",
-    title: "Business Systems & Workflows",
-    desc: "When a website isn't enough — I build the internal tools and automated workflows that replace spreadsheets and let your business run without you managing every step.",
-    deliverables: [
-      "Operations dashboards & admin panels",
-      "Lead and pipeline management",
-      "Automated email notifications",
-      "PDF and document generation",
-      "WhatsApp workflow integration",
-    ],
-    img: "/ecommerce.png",
-    cta: "See a real example",
-    ctaHref: "/systems",
   },
 ];
 
@@ -212,50 +301,50 @@ const process = [
   {
     step: "01",
     title: "Discovery",
-    desc: "You describe your business and what you need. No lengthy forms — a WhatsApp message is fine. I ask the right questions.",
+    desc: "We begin by understanding your business, the challenge you want to solve and what a successful outcome should look like. You can start with a WhatsApp message or email.",
   },
   {
     step: "02",
-    title: "Scope & Quote",
-    desc: "I send a clear scope document with timeline and price. You know exactly what you're getting before any work begins.",
+    title: "Scope & Proposal",
+    desc: "Your requirements are translated into a clear project scope, deliverables, timeline and quotation. Everything is agreed in writing before development begins.",
   },
   {
     step: "03",
-    title: "Design & Build",
-    desc: "Work starts. I send written updates at each milestone — no unnecessary calls, no disappearing for weeks.",
+    title: "Design & Development",
+    desc: "The solution is designed and developed around the agreed requirements. Progress updates are provided at key milestones so you can follow the work.",
   },
   {
     step: "04",
-    title: "Review & Refine",
-    desc: "You review the work and request changes. Revisions are included. Nothing ships until you're satisfied.",
+    title: "Review & Refinement",
+    desc: "You review the work against the agreed scope. Feedback and included revisions are addressed before the project is prepared for launch.",
   },
   {
     step: "05",
-    title: "Launch & Hand-off",
-    desc: "Your site goes live. You get everything — code, credentials, and a walkthrough of how to manage it yourself.",
+    title: "Launch & Handover",
+    desc: "Once approved, the solution is deployed and handed over with the relevant project files, access details and guidance for using or managing it.",
   },
 ];
 
 const qualities = [
   {
     icon: DevicePhoneMobileIcon,
-    title: "Mobile-first",
-    desc: "Most of your visitors are on their phones. Every layout is designed for mobile and scaled up — not the other way around.",
+    title: "Responsive by design",
+    desc: "Solutions are designed to work across mobile phones, tablets and desktop screens, with usability considered at every stage.",
   },
   {
     icon: BoltIcon,
-    title: "Fast by default",
-    desc: "Built with Next.js — server-rendered, image-optimised, and scored well on Core Web Vitals out of the box.",
+    title: "Performance-conscious",
+    desc: "Development considers loading performance, efficient assets and appropriate technical choices to create a responsive experience.",
   },
   {
     icon: MagnifyingGlassIcon,
-    title: "SEO-structured",
-    desc: "Semantic HTML, meta tags, Open Graph, auto-generated sitemaps, and structured data on every page.",
+    title: "Search-ready foundations",
+    desc: "Websites are built with semantic structure, relevant metadata, crawlable pages and appropriate technical SEO foundations.",
   },
   {
     icon: ClipboardDocumentCheckIcon,
-    title: "Scope-first process",
-    desc: "Nothing ambiguous. Scope, price, and timeline are agreed in writing before a single line of code is written.",
+    title: "Clear project scope",
+    desc: "Deliverables, responsibilities, pricing and timelines are documented before work begins. This keeps expectations clear throughout the project.",
   },
 ];
 
@@ -263,13 +352,13 @@ const plans = [
   {
     name: "Starter",
     price: "$300 – $500",
-    desc: "For businesses that need a clean, credible online presence fast.",
+    desc: "For businesses that need a clean, credible online presence.",
     features: [
       "1–3 pages",
-      "Mobile responsive",
+      "Mobile-responsive design",
       "Contact form",
       "Basic on-page SEO",
-      "Deployed & handed off",
+      "Deployment and handover",
     ],
     highlight: false,
     cta: "Get a quote",
@@ -277,12 +366,12 @@ const plans = [
   {
     name: "Standard",
     price: "$600 – $1,200",
-    desc: "For businesses ready to invest in a proper website that works hard.",
+    desc: "For businesses ready to invest in a more complete website.",
     features: [
       "4–6 pages",
       "Custom design",
-      "SEO optimised",
-      "CMS (if needed)",
+      "SEO-optimised structure",
+      "CMS, if required",
       "2 rounds of revisions",
       "30-day post-launch support",
     ],
@@ -292,24 +381,44 @@ const plans = [
   {
     name: "Growth",
     price: "$1,500+",
-    desc: "For businesses that need more — a full site plus the systems behind it.",
+    desc: "For businesses that need a larger website and additional functionality.",
     features: [
       "6+ pages",
-      "Animations & interactions",
+      "Animations and interactions",
       "Third-party integrations",
-      "Business systems / dashboard",
+      "Optional business systems or dashboards",
       "Ongoing support available",
-      "Custom quote",
+      "Custom project quotation",
     ],
     highlight: false,
     cta: "Discuss your project",
   },
 ];
 
+const projectBoundaries = [
+  [
+    "Specialist e-commerce platforms",
+    "Large online stores with extensive product catalogues, inventory operations and complex checkout requirements are not part of the standard website packages.",
+  ],
+  [
+    "Complex enterprise platforms",
+    "Large-scale enterprise systems and highly complex multi-tenant SaaS products require separate technical assessment and project arrangements.",
+  ],
+  [
+    "Logo and brand identity design",
+    "Projects are developed around your existing brand identity. Specialist branding work can be referred to an appropriate provider.",
+  ],
+  [
+    "Maintenance-only contracts",
+    "The standard engagement focuses on building and handing over a solution. Ongoing support may be discussed separately where available.",
+  ],
+];
+
 const waLink = (msg) =>
   `https://wa.me/2347039404909?text=${encodeURIComponent(msg)}`;
 
 // ─── PAGE ────────────────────────────────────────────────────────────────────
+
 export default function ServicesPage() {
   return (
     <>
@@ -325,33 +434,37 @@ export default function ServicesPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
+
       <Navbar />
+
       <main className="pt-24 text-zinc-100">
         {/* ── HERO ── */}
         <section className="px-6 md:px-10 pt-16 pb-20 md:max-w-[80%] mx-auto">
           <span className="text-purple-300/50 text-sm font-semibold uppercase tracking-widest">
-            Services
+            Our Services
           </span>
-          <h1 className="mt-3 text-4xl md:text-5xl font-bold text-zinc-50 leading-none tracking-tight max-w-3xl">
-            What I{" "}
+
+          <h1 className="mt-3 text-4xl md:text-5xl font-bold text-zinc-50 leading-tight tracking-tight max-w-4xl">
+            Technology solutions that{" "}
             <span className="bg-clip-text text-transparent bg-linear-to-r from-purple-300 to-fuchsia-400">
-              build
-            </span>{" "}
-            for you.
+              move your business forward.
+            </span>
           </h1>
-          <p className="mt-6 text-gray-300 text-lg max-w-2xl leading-relaxed">
-            Websites that establish credibility. Landing pages that convert.
-            Internal systems that replace the manual work slowing your business
-            down. All of it designed to actually work — not just look good.
+
+          <p className="mt-6 text-gray-300 text-lg max-w-3xl leading-relaxed">
+            DigitalThrive helps businesses establish a stronger online presence,
+            streamline operations and build digital systems that support growth.
+            From professional websites and custom applications to business
+            management systems and workflow automation, we develop practical
+            technology solutions around the way your business works.
           </p>
 
-          {/* Quick trust signals */}
           <div className="mt-10 flex flex-wrap gap-x-8 gap-y-3 text-sm text-gray-400">
             {[
-              "Based in Lagos, working globally",
-              "USD pricing, clear scope",
-              "Built with Next.js",
-              "Replies within 24 hours",
+              "Based in Nigeria, working globally",
+              "Clear project scope and pricing",
+              "Modern web technologies",
+              "Written project updates",
             ].map((signal) => (
               <span key={signal} className="flex items-center gap-2">
                 <span className="w-1.5 h-1.5 rounded-full bg-purple-400/60 shrink-0" />
@@ -361,91 +474,95 @@ export default function ServicesPage() {
           </div>
         </section>
 
-        {/* ── OFFERINGS ── */}
-        <section className="px-6 md:px-10 py-20 border-t border-zinc-800 md:max-w-[80%] mx-auto space-y-6">
-          <div className="mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-zinc-50">
-              What I offer
-            </h2>
-            <p className="mt-2 text-gray-400 max-w-lg">
-              Three types of work, each with a clear purpose.
-            </p>
-          </div>
+        {/* ── OUR SERVICES ── */}
+        <section
+          id="offerings"
+          className="relative px-6 md:px-10 py-20 md:py-28 border-t border-zinc-800 overflow-hidden"
+        >
+          <div className="relative w-full max-w-7xl mx-auto space-y-12">
+            {/* Introduction */}
+            <div className="max-w-3xl">
+              <span className="text-purple-300/70 text-sm font-semibold uppercase tracking-widest">
+                What we do
+              </span>
 
-          <div className="space-y-5">
-            {offerings.map((offer, i) => {
-              const Icon = offer.icon;
-              return (
+              <h2 className="mt-4 text-3xl md:text-4xl lg:text-5xl font-bold text-zinc-50 leading-tight tracking-tight">
+                Technology solutions built around{" "}
+                <span className="bg-clip-text text-transparent bg-linear-to-r from-purple-300 to-fuchsia-400">
+                  your business.
+                </span>
+              </h2>
+
+              <p className="mt-5 text-gray-400 text-base md:text-lg leading-relaxed max-w-2xl">
+                We help businesses establish their online presence, improve
+                operations and build digital solutions that support growth.
+              </p>
+            </div>
+
+            {/* Service cards */}
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+              {offerings.map(({ icon: Icon, title, desc }, index) => (
                 <div
-                  key={offer.title}
-                  className="group grid grid-cols-1 lg:grid-cols-5 gap-0 bg-zinc-900/40 hover:bg-zinc-900/60 border border-zinc-800 hover:border-zinc-700 rounded-2xl overflow-hidden transition-all duration-300"
+                  key={title}
+                  className="group relative flex items-center justify-between gap-5 min-h-52.5 p-6 md:p-7 rounded-2xl border border-zinc-800 bg-zinc-900/40 hover:border-purple-500/40 hover:bg-zinc-900/70 transition-all duration-300"
                 >
-                  {/* Image — 2 cols */}
-                  <div className="lg:col-span-2 relative h-56 lg:h-auto min-h-50">
-                    <Image
-                      src={offer.img}
-                      alt={offer.title}
-                      fill
-                      sizes="(max-width: 1024px) 100vw, 40vw"
-                      className="object-cover group-hover:scale-105 transition-transform duration-500"
-                    />
-                    <div className="absolute inset-0 bg-purple-900/50 mix-blend-multiply pointer-events-none" />
-                  </div>
-
-                  {/* Content — 3 cols */}
-                  <div className="lg:col-span-3 p-8 flex flex-col justify-between gap-6">
-                    <div className="space-y-4">
-                      <div className="flex items-center gap-3">
-                        <Icon className="w-5 h-5 text-purple-400/80" />
-                        {offer.tag && (
-                          <span className="text-xs font-semibold px-2 py-0.5 rounded-full bg-purple-500/15 text-purple-300 border border-purple-500/20">
-                            {offer.tag}
-                          </span>
-                        )}
+                  {/* Text content */}
+                  <div className="flex-1 min-w-0">
+                    <div className="flex items-center gap-3 mb-5">
+                      <div className="w-10 h-10 shrink-0 rounded-xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center">
+                        <Icon className="w-5 h-5 text-purple-300" />
                       </div>
-                      <h3 className="text-2xl font-bold text-zinc-50">
-                        {offer.title}
-                      </h3>
-                      <p className="text-gray-300 leading-relaxed">
-                        {offer.desc}
-                      </p>
 
-                      {/* Deliverables */}
-                      <ul className="space-y-1.5 pt-2">
-                        {offer.deliverables.map((d) => (
-                          <li
-                            key={d}
-                            className="flex items-start gap-2 text-sm text-gray-400"
-                          >
-                            <span className="text-purple-400 mt-0.5 shrink-0">
-                              ✦
-                            </span>
-                            {d}
-                          </li>
-                        ))}
-                      </ul>
+                      <span className="text-xs font-semibold tracking-widest text-zinc-600">
+                        0{index + 1}
+                      </span>
                     </div>
 
+                    <h3 className="text-lg md:text-xl font-semibold text-zinc-100 leading-snug">
+                      {title}
+                    </h3>
+
+                    <p className="mt-3 text-sm text-gray-400 leading-relaxed">
+                      {desc}
+                    </p>
+
                     <a
-                      href={
-                        offer.ctaHref
-                          ? undefined
-                          : waLink(
-                              `Hi Hazael, I'm interested in a ${offer.title}. Here's what I need: [brief description]`,
-                            )
-                      }
-                      {...(offer.ctaHref
-                        ? { href: offer.ctaHref }
-                        : { target: "_blank", rel: "noopener noreferrer" })}
-                      className="self-start inline-flex items-center gap-2 text-sm font-semibold text-purple-300 hover:text-white transition-colors group/link"
+                      href={waLink(
+                        `Hello DigitalThrive, I'd like to discuss your ${title} service.`,
+                      )}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-purple-300 hover:text-purple-200 transition-colors"
                     >
-                      {offer.cta}
-                      <ArrowLongRightIcon className="w-4 h-4 group-hover/link:translate-x-1 transition-transform duration-200" />
+                      Learn more
+                      <ArrowLongRightIcon className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                     </a>
                   </div>
+
+                  {/* Image */}
                 </div>
-              );
-            })}
+              ))}
+            </div>
+
+            {/* Closing CTA */}
+            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5 pt-3">
+              <p className="text-gray-400 text-sm md:text-base leading-relaxed max-w-2xl">
+                Not sure what your business needs? Let&apos;s discuss your goals
+                and identify the right digital solution.
+              </p>
+
+              <a
+                href={waLink(
+                  "Hello DigitalThrive, I'd like to discuss a digital solution for my business.",
+                )}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="shrink-0 inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-linear-to-r from-purple-500 to-fuchsia-500 text-white text-sm font-semibold hover:opacity-90 transition-opacity"
+              >
+                Discuss a project
+                <ArrowLongRightIcon className="w-4 h-4" />
+              </a>
+            </div>
           </div>
         </section>
 
@@ -454,27 +571,26 @@ export default function ServicesPage() {
           <div className="md:max-w-[80%] mx-auto">
             <div className="mb-14">
               <h2 className="text-3xl md:text-4xl font-bold text-zinc-50">
-                How it works
+                How we work
               </h2>
               <p className="mt-2 text-gray-400 max-w-lg">
-                A defined process from first message to launch. No surprises.
+                A structured process that keeps your project clear, organised
+                and moving towards delivery.
               </p>
             </div>
 
-            {/* Timeline */}
             <div className="relative">
-              {/* Vertical line — desktop only */}
               <div className="hidden md:block absolute left-4.75 top-2 bottom-2 w-px bg-zinc-800" />
 
               <div className="space-y-10">
                 {process.map(({ step, title, desc }) => (
                   <div key={step} className="flex gap-8 items-start">
-                    {/* Step marker */}
                     <div className="shrink-0 w-10 h-10 rounded-full bg-zinc-900 border border-zinc-700 flex items-center justify-center z-10">
                       <span className="text-xs font-bold text-purple-400">
                         {step}
                       </span>
                     </div>
+
                     <div className="pb-2">
                       <h3 className="font-semibold text-zinc-50 text-lg">
                         {title}
@@ -490,64 +606,95 @@ export default function ServicesPage() {
           </div>
         </section>
 
-        {/* ── QUALITIES ── */}
-        <section className="px-6 md:px-10 py-20 border-t border-zinc-800">
-          <div className="md:max-w-[80%] mx-auto">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-              {/* Photo */}
-              <div className="relative rounded-2xl overflow-hidden order-last lg:order-first">
-                <Image
-                  src="/hazael-audi (2).jpg"
-                  alt="Audi Hazael — Website and systems developer"
-                  width={600}
-                  height={700}
-                  className="w-full object-cover"
-                />
-                <div className="absolute inset-0 bg-purple-900/40 mix-blend-multiply pointer-events-none" />
-                {/* Floating badge */}
-                <div className="absolute bottom-5 left-5 bg-black/70 backdrop-blur-sm border border-zinc-700 rounded-xl px-4 py-3">
-                  <p className="text-sm font-semibold text-zinc-200">
-                    Audi Hazael
-                  </p>
-                  <p className="text-xs text-zinc-400 mt-0.5">
-                    Website & Systems Developer · Lagos, NG
-                  </p>
-                </div>
-              </div>
+        {/* ── OUR STANDARDS ── */}
+        <section className="relative px-6 md:px-10 py-20 md:py-24 border-t border-zinc-800 overflow-hidden">
+          {/* Subtle background accent */}
+          <div className="absolute top-0 right-0 w-96 h-96 bg-purple-600/5 blur-[120px] rounded-full pointer-events-none" />
 
-              {/* Qualities grid */}
-              <div className="space-y-6">
-                <div>
-                  <h2 className="text-3xl md:text-4xl font-bold text-zinc-50">
-                    Built to a standard, not a template.
-                  </h2>
-                  <p className="mt-3 text-gray-400 leading-relaxed">
-                    Every project ships with these as baseline — not upgrades
-                    you have to ask for.
-                  </p>
-                </div>
+          <div className="relative w-full max-w-6xl mx-auto space-y-12">
+            {/* Section introduction */}
+            <div className="max-w-3xl">
+              <span className="text-purple-300/60 text-sm font-semibold uppercase tracking-widest">
+                Our approach
+              </span>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  {qualities.map(({ icon: Icon, title, desc }) => (
-                    <div
-                      key={title}
-                      className="bg-zinc-900/40 border border-zinc-800 hover:border-zinc-700 rounded-xl p-5 space-y-2 transition-colors duration-200"
-                    >
-                      <div className="flex items-center gap-2">
-                        <Icon className="w-4 h-4 text-purple-400/80 shrink-0" />
-                        <h4 className="font-semibold text-zinc-50 text-sm">
-                          {title}
-                        </h4>
-                      </div>
-                      <p className="text-gray-400 text-sm leading-relaxed">
-                        {desc}
-                      </p>
+              <h2 className="mt-4 text-3xl md:text-4xl lg:text-5xl font-bold text-zinc-50 leading-tight tracking-tight">
+                Technology should solve problems,{" "}
+                <span className="bg-clip-text text-transparent bg-linear-to-r from-purple-300 to-fuchsia-400">
+                  not create new ones.
+                </span>
+              </h2>
+
+              <p className="mt-5 text-gray-400 text-base md:text-lg leading-relaxed max-w-2xl">
+                We believe effective digital solutions should be reliable, easy
+                to use and built around real business needs. Every project
+                follows practical development standards designed to deliver
+                lasting value.
+              </p>
+            </div>
+
+            {/* Standards grid */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              {qualities.map(({ icon: Icon, title, desc }, index) => (
+                <div
+                  key={title}
+                  className="group relative bg-zinc-900/50 border border-zinc-800 hover:border-purple-500/30 rounded-2xl p-6 md:p-7 transition-all duration-300"
+                >
+                  <div className="flex items-center justify-between mb-7">
+                    <div className="w-11 h-11 rounded-xl bg-purple-500/10 border border-purple-500/15 flex items-center justify-center">
+                      <Icon className="w-5 h-5 text-purple-300" />
                     </div>
-                  ))}
+
+                    <span className="text-xs font-semibold tracking-widest text-zinc-600">
+                      0{index + 1}
+                    </span>
+                  </div>
+
+                  <h3 className="text-lg font-semibold text-zinc-100">
+                    {title}
+                  </h3>
+
+                  <p className="mt-3 text-sm text-gray-400 leading-relaxed">
+                    {desc}
+                  </p>
+
+                  <div className="absolute bottom-0 left-6 right-6 h-px bg-linear-to-r from-purple-500/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                 </div>
-                <IndustriesLinkOut />
+              ))}
+            </div>
+
+            {/* Closing statement */}
+            <div className="relative rounded-2xl border border-zinc-800 bg-linear-to-br from-purple-950/30 via-zinc-900/60 to-zinc-900/30 p-7 md:p-10 overflow-hidden">
+              <div className="absolute -right-16 -top-20 w-64 h-64 rounded-full bg-purple-500/10 blur-[80px] pointer-events-none" />
+
+              <div className="relative flex flex-col md:flex-row md:items-center md:justify-between gap-7">
+                <div className="max-w-2xl">
+                  <h3 className="text-xl md:text-2xl font-bold text-zinc-50">
+                    Built with purpose. Delivered with clarity.
+                  </h3>
+
+                  <p className="mt-3 text-gray-400 leading-relaxed">
+                    From the first conversation to final handover, we keep
+                    requirements clear, communicate progress and focus on
+                    building solutions that serve a genuine business purpose.
+                  </p>
+                </div>
+
+                <a
+                  href={waLink(
+                    "Hello DigitalThrive, I'd like to discuss a digital solution for my business: [brief description]",
+                  )}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="shrink-0 inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-linear-to-r from-purple-500 to-fuchsia-500 hover:opacity-90 text-white text-sm font-semibold transition-opacity"
+                >
+                  Discuss a project
+                  <ArrowLongRightIcon className="w-4 h-4" />
+                </a>
               </div>
             </div>
+
+            <IndustriesLinkOut />
           </div>
         </section>
 
@@ -559,11 +706,12 @@ export default function ServicesPage() {
           <div className="md:max-w-[80%] mx-auto space-y-12">
             <div>
               <h2 className="text-3xl md:text-4xl font-bold text-zinc-50">
-                Transparent pricing
+                Website packages & pricing
               </h2>
-              <p className="mt-2 text-gray-400 max-w-lg">
-                Fixed packages as a starting point. Every project gets a custom
-                quote based on actual scope.
+              <p className="mt-2 text-gray-400 max-w-2xl">
+                These packages provide a starting point for website projects.
+                Custom applications, business systems and automation projects
+                are scoped and quoted separately based on their requirements.
               </p>
             </div>
 
@@ -573,7 +721,7 @@ export default function ServicesPage() {
                   key={name}
                   className={`relative flex flex-col rounded-2xl p-7 border transition-all duration-200 ${
                     highlight
-                      ? "bg-purple-900/20 border-purple-500/40 shadow-lg shadow-purple-900/20"
+                      ? "bg-purple-900/20 border-purple-500/40"
                       : "bg-zinc-900/40 border-zinc-800 hover:border-zinc-700"
                   }`}
                 >
@@ -594,22 +742,22 @@ export default function ServicesPage() {
                   </div>
 
                   <ul className="space-y-2.5 flex-1 mb-8">
-                    {features.map((f) => (
+                    {features.map((feature) => (
                       <li
-                        key={f}
+                        key={feature}
                         className="flex items-start gap-2 text-sm text-gray-300"
                       >
                         <span className="text-purple-400 shrink-0 mt-0.5">
                           ✦
                         </span>
-                        {f}
+                        {feature}
                       </li>
                     ))}
                   </ul>
 
                   <a
                     href={waLink(
-                      `Hi Hazael, I'm interested in the ${name} package. Here's what I need: [brief description]`,
+                      `Hello DigitalThrive, I'm interested in the ${name} website package. Here's what I need: [brief description]`,
                     )}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -626,44 +774,30 @@ export default function ServicesPage() {
             </div>
 
             <p className="text-sm text-gray-500 text-center">
-              All prices in USD. Nigerian businesses can pay in NGN equivalent.
-              Final price depends on scope — you&apos;ll always get a written
-              quote before work begins.
+              All prices are in USD. Nigerian businesses can pay in the NGN
+              equivalent. Final pricing depends on the agreed project scope. A
+              written quotation is provided before work begins.
             </p>
           </div>
         </section>
 
-        {/* ── WHAT I DON'T DO ── */}
+        {/* ── PROJECT SCOPE ── */}
         <section className="px-6 md:px-10 py-16 border-t border-zinc-800">
           <div className="md:max-w-[80%] mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
             <div>
               <h2 className="text-2xl font-bold text-zinc-50">
-                What I don&apos;t do
+                Project scope & specialist services
               </h2>
+
               <p className="mt-2 text-gray-400 text-sm leading-relaxed max-w-sm">
-                Knowing this upfront saves everyone time.
+                Not every project fits a standard package. These boundaries help
+                set clear expectations before an engagement begins.
               </p>
+
               <ul className="mt-6 space-y-3">
-                {[
-                  [
-                    "E-commerce stores",
-                    "Shopify or WooCommerce stores with product catalogues and checkout flows.",
-                  ],
-                  [
-                    "Complex SaaS dashboards",
-                    "Multi-tenant platforms with complex user permission systems are outside scope.",
-                  ],
-                  [
-                    "Logo & brand design",
-                    "I work with your existing brand. For brand identity, I can refer you to someone.",
-                  ],
-                  [
-                    "Maintenance-only contracts",
-                    "I build and hand off — I don't offer ongoing monthly maintenance retainers.",
-                  ],
-                ].map(([title, desc]) => (
+                {projectBoundaries.map(([title, desc]) => (
                   <li key={title} className="flex gap-3 text-sm">
-                    <span className="text-zinc-600 mt-0.5 shrink-0">✕</span>
+                    <span className="text-zinc-600 mt-0.5 shrink-0">•</span>
                     <span>
                       <span className="text-zinc-300 font-medium">{title}</span>
                       <span className="text-gray-500"> — {desc}</span>
@@ -675,22 +809,25 @@ export default function ServicesPage() {
 
             <div className="bg-zinc-900/40 border border-zinc-800 rounded-2xl p-7 space-y-4">
               <h3 className="font-bold text-zinc-50 text-lg">
-                Not sure if I&apos;m the right fit?
+                Have a project in mind?
               </h3>
+
               <p className="text-gray-400 text-sm leading-relaxed">
-                Send me a message with what you have in mind. If it&apos;s
-                something I can&apos;t do well, I&apos;ll tell you honestly and
-                point you somewhere that can.
+                Tell us what your business needs to achieve. We will assess the
+                requirements, explain what is practical and provide a clear
+                direction for the project. If a request falls outside our
+                capabilities, we will be upfront about it.
               </p>
+
               <a
                 href={waLink(
-                  "Hi Hazael, I have a project I'd like to discuss: [brief description]",
+                  "Hello DigitalThrive, I have a project I'd like to discuss: [brief description]",
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 text-sm font-semibold text-purple-300 hover:text-white transition-colors group"
               >
-                Send a message
+                Discuss your project
                 <ArrowLongRightIcon className="w-4 h-4 group-hover:translate-x-1 transition-transform duration-200" />
               </a>
             </div>
@@ -699,6 +836,7 @@ export default function ServicesPage() {
 
         <CTA />
       </main>
+
       <Footer />
     </>
   );

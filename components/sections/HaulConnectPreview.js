@@ -17,11 +17,6 @@ const fadeInUp = {
 export default function HaulConnectPreview() {
   return (
     <section className="relative py-24 px-6 md:px-10 border-t border-zinc-800 overflow-hidden">
-      {/* Ambient glow behind the screenshot */}
-      <div className="absolute inset-0 -z-10 pointer-events-none">
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-150 h-100 bg-purple-700/15 blur-[120px] rounded-full" />
-      </div>
-
       <div className="mx-auto md:max-w-[80%] space-y-14">
         {/* ── Top: label + headline + description side by side ── */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-end">
@@ -98,13 +93,7 @@ export default function HaulConnectPreview() {
           style={{ perspective: "1200px" }}
           className="relative group"
         >
-          {/* Glow under the image */}
-          <div
-            className="absolute -inset-2 bg-purple-600/20 blur-2xl rounded-2xl -z-10 
-                          group-hover:bg-purple-600/30 transition-all duration-700"
-          />
-
-          <div className="relative rounded-xl overflow-hidden border border-zinc-700/60 shadow-2xl shadow-black/60">
+          <div className="relative rounded-xl overflow-hidden border border-zinc-700/60">
             <Image
               src="/dashboard-screenshot.png"
               alt="HaulConnect operations dashboard showing dual kanban pipeline for leads and jobs"

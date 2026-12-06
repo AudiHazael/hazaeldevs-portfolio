@@ -99,7 +99,7 @@ export default function ContactForm() {
                 <ChevronUpDownIcon className="w-4 h-4 text-zinc-500 shrink-0" />
               </Listbox.Button>
 
-              <Listbox.Options className="absolute z-20 mt-2 w-full bg-zinc-900 border border-zinc-700 rounded-xl shadow-xl overflow-hidden">
+              <Listbox.Options className="absolute z-20 mt-2 w-full bg-zinc-900 border border-zinc-700 rounded-xl overflow-hidden">
                 {subjects.map((item) => (
                   <Listbox.Option key={item.value} value={item}>
                     {({ active, selected }) => (
@@ -195,7 +195,7 @@ export default function ContactForm() {
             exit={{ opacity: 0 }}
           >
             <motion.div
-              className="bg-zinc-900 border border-zinc-800 rounded-2xl p-10 max-w-sm w-full text-center space-y-4 shadow-2xl"
+              className="bg-zinc-900 border border-zinc-800 rounded-2xl p-10 max-w-sm w-full text-center space-y-4"
               initial={{ scale: 0.9, y: 20 }}
               animate={{ scale: 1, y: 0 }}
               exit={{ scale: 0.9, y: 20 }}

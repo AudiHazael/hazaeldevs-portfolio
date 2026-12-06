@@ -149,14 +149,14 @@ export default function Faq() {
                 href="https://wa.me/2347039404909?text=Hi%20Hazael%2C%20I%20have%20a%20question%20about%20a%20website%20project%20and%20would%20like%20to%20chat."
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex relative items-center gap-2 bg-linear-to-r from-purple-500/70 to-fuchsia-500/60 shadow-black/30 shadow-lg hover:shadow-xl backdrop-blur-md px-8 py-3 rounded-full focus-outline-none focus-visible:ring-4 focus-visible:ring-purple-400/30 font-semibold text-white transition-all duration-300 ease-out"
+                className="inline-flex relative items-center gap-2 bg-linear-to-r from-purple-500/70 to-fuchsia-500/60 backdrop-blur-md px-8 py-3 rounded-full focus-outline-none focus-visible:ring-4 focus-visible:ring-purple-400/30 font-semibold text-white transition-all duration-300 ease-out"
               >
                 Chat with me
               </a>
 
               <a
                 href="#contact"
-                className="inline-flex items-center gap-2 bg-black/5 hover:bg-white/10 shadow-black/20 shadow-sm backdrop-blur-md px-8 py-3 border border-purple-300/30 hover:border-purple-300/50 rounded-full focus-outline-none focus-visible:ring-4 focus-visible:ring-purple-300/30 font-semibold text-purple-200/90 hover:text-white transition-all duration-300 ease-out"
+                className="inline-flex items-center gap-2 bg-black/5 hover:bg-white/10 backdrop-blur-md px-8 py-3 border border-purple-300/30 hover:border-purple-300/50 rounded-full focus-outline-none focus-visible:ring-4 focus-visible:ring-purple-300/30 font-semibold text-purple-200/90 hover:text-white transition-all duration-300 ease-out"
               >
                 Request a Quote
               </a>

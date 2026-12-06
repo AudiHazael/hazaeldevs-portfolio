@@ -29,13 +29,6 @@ const CombinedHeroAbout = () => {
 
   return (
     <section className="relative bg-linear-to-b from-gray-900 via-zinc-900 to-black px-6 py-12 overflow-hidden text-gray-100">
-      {/* Decorative Glow */}
-      <div className="-z-10 absolute inset-0">
-        <div className="top-10 left-0 absolute bg-indigo-700/25 blur-3xl rounded-full w-72 h-72 animate-pulse" />
-        <div className="top-40 right-10 absolute bg-purple-500/20 blur-3xl rounded-full w-80 h-80 animate-pulse" />
-        <div className="bottom-10 left-20 absolute bg-indigo-600/20 blur-3xl rounded-full w-60 h-60 animate-pulse" />
-      </div>
-
       <div className="items-center gap-4 grid grid-cols-1 lg:grid-cols-2 mx-auto md:max-w-[80%]">
         {/* LEFT — Hero */}
         <motion.div
@@ -53,7 +46,7 @@ const CombinedHeroAbout = () => {
             <motion.div
               whileHover={{ scale: 1.05, rotate: 2 }}
               transition={{ type: "spring", stiffness: 150 }}
-              className="relative shadow-xl rounded-full ring-2 ring-purple-400/40 w-28 md:w-32 h-28 md:h-32 overflow-hidden shrink-0"
+              className="relative rounded-full ring-2 ring-purple-400/40 w-28 md:w-32 h-28 md:h-32 overflow-hidden shrink-0"
             >
               <Image
                 src="/hazael-audi.jpg"
@@ -90,7 +83,7 @@ const CombinedHeroAbout = () => {
               href={slide.link}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-black/5 hover:bg-white/10 shadow-black/20 shadow-sm backdrop-blur-md px-8 py-3 border border-purple-300/30 hover:border-purple-300/50 rounded-full font-semibold text-purple-200/90 hover:text-white text-lg transition-all duration-300 ease-out"
+              className="inline-flex items-center gap-2 bg-black/5 hover:bg-white/10 backdrop-blur-md px-8 py-3 border border-purple-300/30 hover:border-purple-300/50 rounded-full font-semibold text-purple-200/90 hover:text-white text-lg transition-all duration-300 ease-out"
             >
               <span>{slide.buttonText}</span>
               <ArrowLongRightIcon className="w-5 h-5" />

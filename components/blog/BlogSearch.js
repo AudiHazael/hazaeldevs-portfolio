@@ -48,7 +48,7 @@ export default function BlogSearch({ posts }) {
 
       {/* Results dropdown */}
       {open && results.length > 0 && (
-        <div className="absolute top-full left-0 right-0 mt-2 bg-zinc-900 border border-zinc-700 rounded-xl shadow-2xl shadow-black/50 overflow-hidden z-50">
+        <div className="absolute top-full left-0 right-0 mt-2 bg-zinc-900 border border-zinc-700 rounded-xl overflow-hidden z-50">
           {results.map((post) => (
             <Link
               key={post.slug}
@@ -67,7 +67,7 @@ export default function BlogSearch({ posts }) {
       )}
 
       {open && query && results.length === 0 && (
-        <div className="absolute top-full left-0 right-0 mt-2 bg-zinc-900 border border-zinc-700 rounded-xl shadow-2xl px-4 py-3 z-50">
+        <div className="absolute top-full left-0 right-0 mt-2 bg-zinc-900 border border-zinc-700 rounded-xl px-4 py-3 z-50">
           <p className="text-sm text-zinc-500">No posts found for &ldquo;{query}&rdquo;</p>
         </div>
       )}

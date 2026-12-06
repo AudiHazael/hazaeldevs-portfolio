@@ -74,8 +74,8 @@ export default function Navbar() {
     <motion.nav
       className={`top-0 left-0 z-50 fixed w-full border-b transition-all duration-300 ${
         scrolled
-          ? "bg-black/60 backdrop-blur-lg shadow-lg shadow-black/30 border-white/10"
-          : "bg-black/20 backdrop-blur-md shadow-sm shadow-black/20 border-white/5"
+          ? "bg-black/60 backdrop-blur-lg border-white/10"
+          : "bg-black/20 backdrop-blur-md border-white/5"
       }`}
       initial="hidden"
       animate="visible"

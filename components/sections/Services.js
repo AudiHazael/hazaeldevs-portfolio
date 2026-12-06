@@ -112,12 +112,6 @@ function Services({ showHeading = false }) {
       id="services"
       className="relative overflow-hidden border-t border-white/8 bg-[#09090f] py-20 text-zinc-100 sm:py-24 lg:py-28"
     >
-      {/* Ambient background accents */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -top-32 left-1/2 h-80 w-xl -translate-x-1/2 rounded-full bg-purple-700/10 blur-[110px]"
-      />
-
       <div className="relative mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
         {/* Section heading */}
         <motion.div {...reveal} className="mb-12 max-w-3xl sm:mb-16">
@@ -257,118 +251,121 @@ function Services({ showHeading = false }) {
 
       {/* Why work with me */}
       <div className="relative mx-auto mt-24 max-w-7xl px-5 sm:mt-32 sm:px-8 lg:px-10">
-        <div className="grid grid-cols-1 gap-12 lg:grid-cols-[1fr_0.8fr] lg:items-center lg:gap-16">
-          {/* Benefits */}
-          <div>
-            <motion.div {...reveal} className="mb-9 max-w-xl">
-              <div className="mb-5 flex items-center gap-3">
-                <span className="h-px w-8 bg-purple-400" />
-                <p className="text-xs font-semibold uppercase tracking-[0.24em] text-purple-300">
-                  The difference
-                </p>
-              </div>
-
-              <h2 className="text-2xl md:text-3xl font-semibold tracking-tight text-white ">
-                Good design is only the beginning.
-              </h2>
-
-              <p className="mt-4 text-sm leading-7 text-zinc-400 sm:text-base">
-                Your website or system should serve a purpose, solve a problem,
-                and make work easier. That is the standard behind every project.
-              </p>
-            </motion.div>
-
-            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-              {reasons.map((reason, index) => {
-                const Icon = reason.icon;
-
-                return (
-                  <motion.article
-                    key={reason.number}
-                    {...reveal}
-                    transition={
-                      reduceMotion
-                        ? undefined
-                        : {
-                            ...fadeInUp.visible.transition,
-                            delay: index * 0.08,
-                          }
-                    }
-                    className="rounded-xl border border-white/8 bg-white/2.5 p-5 transition-colors duration-300 hover:border-purple-400/25"
-                  >
-                    <div className="mb-5 flex items-center justify-between">
-                      <span className="text-xs font-medium tracking-widest text-zinc-600">
-                        {reason.number}
-                      </span>
-
-                      <div className="flex h-9 w-9 items-center justify-center rounded-lg border border-purple-400/15 bg-purple-400/8">
-                        <Icon
-                          aria-hidden="true"
-                          className="h-4 w-4 text-purple-300"
-                        />
-                      </div>
-                    </div>
-
-                    <h3 className="text-base font-semibold text-zinc-100">
-                      {reason.title}
-                    </h3>
-
-                    <p className="mt-2 text-sm leading-6 text-zinc-400">
-                      {reason.description}
-                    </p>
-                  </motion.article>
-                );
-              })}
-            </div>
-
-            <div className="mt-6">
-              <IndustriesLinkOut variant="inline" className="w-full" />
-            </div>
+        {/* Section heading */}
+        <motion.div {...reveal} className="mb-12 max-w-3xl sm:mb-14">
+          <div className="mb-5 flex items-center gap-3">
+            <span className="h-px w-8 bg-purple-400" />
+            <p className="text-xs font-semibold uppercase tracking-[0.24em] text-purple-300">
+              The difference
+            </p>
           </div>
 
-          {/* Profile panel */}
+          <h2 className="text-3xl font-semibold leading-tight tracking-tight text-white sm:text-4xl">
+            Good design is only the beginning.
+          </h2>
 
-          <motion.div {...reveal} className="relative w-full min-w-0 lg:mt-32">
-            <div className="absolute -inset-3 rounded-3xl border border-purple-400/10" />
+          <p className="mt-4 max-w-2xl text-sm leading-7 text-zinc-400 sm:text-base sm:leading-8">
+            Your website or system should serve a purpose, solve a problem, and
+            make work easier. That is the standard behind every project.
+          </p>
+        </motion.div>
 
-            <div className="relative w-full overflow-hidden rounded-2xl border border-white/10 bg-zinc-900">
-              <div className="relative w-full aspect-4/5 max-h-140 ">
-                <Image
-                  src="/hazael-audi (2).jpg"
-                  alt="Hazael Audi, website and systems developer"
-                  fill
-                  sizes="(max-width: 1023px) 100vw, 40vw"
-                  className="object-cover object-center transition-transform duration-700 hover:scale-[1.02]"
-                />
+        {/* Benefits and profile */}
+        <div className="grid grid-cols-1 items-stretch gap-8 lg:grid-cols-[1fr_0.9fr] lg:gap-10">
+          {/* Benefits */}
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+            {reasons.map((reason, index) => {
+              const Icon = reason.icon;
 
-                <div className="absolute inset-0 bg-linear-to-t from-[#09090f] via-[#09090f]/10 to-transparent" />
+              return (
+                <motion.article
+                  key={reason.number}
+                  {...reveal}
+                  transition={
+                    reduceMotion
+                      ? undefined
+                      : {
+                          ...fadeInUp.visible.transition,
+                          delay: index * 0.08,
+                        }
+                  }
+                  className="flex flex-col rounded-2xl border border-white/8 bg-white/[0.025] p-6 transition-all duration-300 hover:border-purple-400/25 hover:bg-white/[0.04] sm:p-7"
+                >
+                  <div className="mb-7 flex items-center justify-between">
+                    <span className="text-xs font-medium tracking-widest text-zinc-600">
+                      {reason.number}
+                    </span>
 
-                <div className="absolute inset-x-0 bottom-0 bg-black/25 p-6 sm:p-8">
-                  <p className="text-xs font-semibold uppercase tracking-[0.2em] text-purple-300">
-                    Your digital partner
-                  </p>
+                    <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-purple-400/15 bg-purple-400/[0.08]">
+                      <Icon
+                        aria-hidden="true"
+                        className="h-4 w-4 text-purple-300"
+                      />
+                    </div>
+                  </div>
 
-                  <h3 className="mt-3 text-2xl font-semibold tracking-tight text-white sm:text-3xl">
-                    Hazael Audi
+                  <h3 className="text-lg font-semibold leading-snug text-zinc-100">
+                    {reason.title}
                   </h3>
 
-                  <p className="mt-2 max-w-sm text-sm leading-6 text-zinc-300">
-                    Frontend development, business websites, and practical
-                    digital systems.
+                  <p className="mt-3 text-sm leading-7 text-zinc-400">
+                    {reason.description}
                   </p>
+                </motion.article>
+              );
+            })}
+          </div>
 
-                  <a
-                    href="/contact"
-                    className="mt-6 inline-flex items-center gap-2 rounded-lg border border-white/20 bg-white/5 px-4 py-3 text-sm font-medium text-white backdrop-blur-sm transition-colors hover:border-purple-300/50 hover:bg-purple-400/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-300"
-                  >
-                    Work with me
-                    <ArrowRight aria-hidden="true" className="h-4 w-4" />
-                  </a>
-                </div>
+          {/* Profile image */}
+          <motion.div {...reveal} className="relative min-w-0">
+            <div className="absolute -inset-2 rounded-3xl border border-purple-400/10" />
+
+            <div className="relative h-full min-h-[460px] overflow-hidden rounded-2xl border border-white/10 bg-zinc-900 sm:min-h-[540px] lg:min-h-0">
+              <Image
+                src="/hazael-audi (2).jpg"
+                alt="Hazael Audi, website and systems developer"
+                fill
+                sizes="(max-width: 1023px) 100vw, 42vw"
+                className="object-cover object-center transition-transform duration-700 hover:scale-[1.025]"
+              />
+
+              {/* Image overlay */}
+              <div className="absolute inset-0 bg-gradient-to-t from-[#09090f] via-[#09090f]/15 to-transparent" />
+
+              {/* Profile details */}
+              <div className="absolute inset-x-0 bottom-0 p-6 sm:p-8">
+                <p className="text-xs font-semibold uppercase tracking-[0.22em] text-purple-300">
+                  Your digital partner
+                </p>
+
+                <h3 className="mt-3 text-3xl font-semibold tracking-tight text-white sm:text-4xl">
+                  Hazael Audi
+                </h3>
+
+                <p className="mt-3 max-w-sm text-sm leading-7 text-zinc-300">
+                  Frontend development, business websites, and practical digital
+                  systems.
+                </p>
+
+                <a
+                  href="/contact"
+                  className="mt-6 inline-flex items-center gap-3 rounded-lg border border-white/20 bg-white/[0.07] px-5 py-3 text-sm font-medium text-white backdrop-blur-md transition-all duration-300 hover:border-purple-300/50 hover:bg-purple-400/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-300"
+                >
+                  Work with me
+                  <ArrowRight
+                    aria-hidden="true"
+                    className="h-4 w-4 transition-transform group-hover:translate-x-1"
+                  />
+                </a>
               </div>
             </div>
           </motion.div>
         </div>
+
+        {/* Industries */}
+        <motion.div {...reveal} className="mt-10 w-full">
+          <IndustriesLinkOut variant="inline" className="w-full" />
+        </motion.div>
       </div>
     </section>
   );

@@ -52,7 +52,10 @@ export default async function IndustryPage({ params }) {
     provider: {
       "@id": "https://www.digitalthrive.com.ng/#organization",
     },
-    areaServed: "Global",
+    areaServed: {
+      "@type": "Place",
+      name: "Worldwide",
+    },
     audience: {
       "@type": "Audience",
       audienceType: industry.name,

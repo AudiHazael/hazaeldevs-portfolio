@@ -76,7 +76,6 @@ export default function NewsletterSignup({ compact = false }) {
   return (
     <section className="relative py-20 px-6 md:px-10 border-t border-zinc-800 overflow-hidden">
       <div className="absolute inset-0 -z-10 pointer-events-none">
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-96 h-48 bg-purple-600/15 blur-3xl rounded-full" />
       </div>
 
       <div className="w-full xl:max-w-6xl mx-auto">

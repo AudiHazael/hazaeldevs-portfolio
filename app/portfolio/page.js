@@ -289,8 +289,7 @@ export default function PortfolioPage() {
 
             {/* Dashboard screenshot */}
             <div className="relative group">
-              <div className="absolute -inset-2 bg-purple-600/15 blur-2xl rounded-3xl -z-10 group-hover:bg-purple-600/25 transition-all duration-700" />
-              <div className="rounded-2xl overflow-hidden border border-zinc-700/60 shadow-2xl shadow-black/60">
+              <div className="rounded-2xl overflow-hidden border border-zinc-700/60">
                 <Image
                   src={featured.img}
                   alt="HaulConnect operations dashboard"

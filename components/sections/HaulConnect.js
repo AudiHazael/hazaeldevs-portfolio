@@ -50,12 +50,6 @@ export default function HaulConnect() {
       id="haulconnect"
       className="relative py-24 px-6 md:px-10 border-t border-zinc-800 overflow-hidden text-zinc-100"
     >
-      {/* Ambient glow */}
-      <div className="absolute inset-0 -z-10 pointer-events-none">
-        <div className="absolute top-20 right-0 w-96 h-96 bg-purple-700/10 blur-3xl rounded-full" />
-        <div className="absolute bottom-10 left-10 w-72 h-72 bg-indigo-600/10 blur-3xl rounded-full" />
-      </div>
-
       <div className="mx-auto md:max-w-[80%] space-y-20">
         {/* ── 1. Hero header ── */}
         <motion.div
@@ -114,11 +108,7 @@ export default function HaulConnect() {
           transition={{ duration: 0.9, ease: [0.25, 0.8, 0.25, 1] }}
           className="relative group"
         >
-          <div
-            className="absolute -inset-1 bg-purple-600/15 blur-xl rounded-2xl -z-10
-                          group-hover:bg-purple-600/25 transition-all duration-700"
-          />
-          <div className="rounded-xl overflow-hidden border border-zinc-700/50 shadow-2xl shadow-black/50">
+          <div className="rounded-xl overflow-hidden border border-zinc-700/50">
             <Image
               src="/haulconnect-site.png"
               alt="HaulConnect public website — logistics company homepage"
@@ -185,13 +175,7 @@ export default function HaulConnect() {
           style={{ perspective: "1400px" }}
           className="relative group"
         >
-          {/* Purple halo */}
-          <div
-            className="absolute -inset-3 bg-purple-600/20 blur-2xl rounded-3xl -z-10
-                          group-hover:bg-purple-600/30 transition-all duration-700"
-          />
-
-          <div className="rounded-2xl overflow-hidden border border-zinc-700/60 shadow-2xl shadow-black/70">
+          <div className="rounded-2xl overflow-hidden border border-zinc-700/60">
             <Image
               src="/dashboard-screenshot.png"
               alt="HaulConnect operations dashboard — dual kanban pipeline for leads and jobs, with real-time margin calculator"

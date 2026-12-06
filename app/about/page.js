@@ -255,8 +255,6 @@ export default function AboutPage() {
                   Lagos, Nigeria · Available for projects
                 </p>
               </div>
-              {/* Glow */}
-              <div className="absolute -inset-4 bg-purple-700/10 blur-3xl rounded-full -z-10" />
             </div>
           </div>
         </section>

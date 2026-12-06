@@ -107,11 +107,6 @@ export default function Contact() {
       id="contact"
       className="relative py-24 px-6 md:px-10 border-t border-zinc-800 overflow-hidden"
     >
-      {/* Glow */}
-      <div className="absolute inset-0 -z-10 pointer-events-none">
-        <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-purple-700/10 blur-[120px] rounded-full" />
-      </div>
-
       <div className="md:max-w-[80%] mx-auto space-y-16">
         {/* ── Header ── */}
         <motion.div

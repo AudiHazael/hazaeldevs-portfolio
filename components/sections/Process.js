@@ -78,11 +78,6 @@ export default function Process() {
       id="process"
       className="relative py-24 px-6 md:px-10 border-t border-zinc-800 overflow-hidden"
     >
-      {/* Glow */}
-      <div className="absolute inset-0 -z-10 pointer-events-none">
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[300px] bg-purple-700/10 blur-[100px] rounded-full" />
-      </div>
-
       <div className="md:max-w-[80%] mx-auto space-y-16">
         {/* ── Header ── */}
         <div className="grid grid-cols-1 gap-8 items-end">
@@ -114,7 +109,7 @@ export default function Process() {
                 onClick={() => setActive(step.id)}
                 className={`group w-full text-left flex items-center gap-4 px-5 py-4 rounded-xl border transition-all duration-200 ${
                   active === step.id
-                    ? "bg-purple-900/30 border-purple-500/40 shadow-lg shadow-purple-900/20"
+                    ? "bg-purple-900/30 border-purple-500/40"
                     : "bg-zinc-900/30 border-zinc-800 hover:border-zinc-700 hover:bg-zinc-900/50"
                 }`}
               >

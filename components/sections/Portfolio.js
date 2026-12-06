@@ -230,7 +230,7 @@ const Portfolio = () => {
                         href={item.previewLink}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="group inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 shadow-black/20 shadow-sm backdrop-blur-md px-4 py-2 border border-indigo-300/30 hover:border-indigo-300/50 rounded-lg focus:outline-none ring-1 ring-white/10 focus-visible:ring-4 focus-visible:ring-indigo-400/30 font-medium text-slate-100 hover:text-white text-sm transition-all duration-300 ease-out"
+                        className="group inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-md px-4 py-2 border border-indigo-300/30 hover:border-indigo-300/50 rounded-lg focus:outline-none ring-1 ring-white/10 focus-visible:ring-4 focus-visible:ring-indigo-400/30 font-medium text-slate-100 hover:text-white text-sm transition-all duration-300 ease-out"
                       >
                         <Icons.LinkIcon className="w-4 h-4" />
                         Live Demo
@@ -241,7 +241,7 @@ const Portfolio = () => {
                         href={item.repoLink}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="group inline-flex items-center gap-2 bg-white/5 hover:bg-white/15 shadow-black/20 shadow-sm backdrop-blur-md px-4 py-2 border border-slate-500/30 hover:border-slate-400/50 rounded-lg focus:outline-none ring-1 ring-white/10 focus-visible:ring-4 focus-visible:ring-slate-400/30 font-medium text-slate-200 hover:text-white text-sm transition-all duration-300 ease-out"
+                        className="group inline-flex items-center gap-2 bg-white/5 hover:bg-white/15 backdrop-blur-md px-4 py-2 border border-slate-500/30 hover:border-slate-400/50 rounded-lg focus:outline-none ring-1 ring-white/10 focus-visible:ring-4 focus-visible:ring-slate-400/30 font-medium text-slate-200 hover:text-white text-sm transition-all duration-300 ease-out"
                       >
                         <Icons.Github className="w-4 h-4" />
                         Code

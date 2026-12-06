@@ -456,11 +456,6 @@ export default function ContactPage() {
         <section className="px-6 md:px-10 py-24">
           <div className="md:max-w-[80%] mx-auto">
             <div className="relative bg-linear-to-br from-purple-900/30 to-zinc-900/60 border border-purple-500/20 rounded-3xl px-8 md:px-14 py-16 overflow-hidden text-center space-y-6">
-              {/* Glow */}
-              <div className="absolute inset-0 -z-10 pointer-events-none">
-                <div className="absolute top-0 left-1/2 -translate-x-1/2 w-96 h-48 bg-purple-600/20 blur-3xl rounded-full" />
-              </div>
-
               <h2 className="text-3xl md:text-5xl font-bold text-zinc-50 leading-tight">
                 Ready when you are.
               </h2>
